@@ -99,7 +99,7 @@ class FarmFeeding(models.Model):
             'description_picking': _('Feed: %s', self.name),
             'product_id': self.feed_product_id.id,
             'product_uom_qty': self.quantity,
-            'product_uom': self.feed_product_id.uom_id.id,
+            'uom_id': self.feed_product_id.uom_id.id,
             'location_id': self.source_location_id.id,
             'location_dest_id': dest.id,
             'company_id': self.company_id.id,
@@ -112,7 +112,7 @@ class FarmFeeding(models.Model):
             self.env['stock.move.line'].create({
                 'move_id': move.id,
                 'product_id': self.feed_product_id.id,
-                'product_uom_id': self.feed_product_id.uom_id.id,
+                'uom_id': self.feed_product_id.uom_id.id,
                 'location_id': self.source_location_id.id,
                 'location_dest_id': dest.id,
                 'quantity': self.quantity,

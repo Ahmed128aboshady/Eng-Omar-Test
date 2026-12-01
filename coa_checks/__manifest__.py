@@ -17,9 +17,9 @@ Designed for businesses operating heavily with post-dated and bank checks:
     """,
     'author': 'Community of Accounts (COA)',
     'website': 'https://www.communityofaccounts.com',
-    'depends': ['account', 'analytic'],
+    'depends': ['account', 'analytic', 'mail'],
     'data': [
-        'security/ir.model.access.csv',
+        'security/ir.access.csv',
         'data/check_sequence.xml',
         'views/checkbook_views.xml',
         'views/check_views.xml',

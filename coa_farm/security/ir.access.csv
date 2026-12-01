@@ -1,4 +1,4 @@
-id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+id,name,model_id:id,group_id:id,for_read,for_write,for_create,for_unlink
 access_farm_species_user,farm.species.user,model_farm_species,group_farm_user,1,0,0,0
 access_farm_species_mgr,farm.species.mgr,model_farm_species,group_farm_manager,1,1,1,1
 access_farm_breed_user,farm.breed.user,model_farm_breed,group_farm_user,1,0,0,0

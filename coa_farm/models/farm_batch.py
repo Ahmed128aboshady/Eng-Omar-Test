@@ -165,7 +165,7 @@ class FarmBatch(models.Model):
             'order_line': [(0, 0, {
                 'product_id': self.product_id.id,
                 'product_qty': self.purchase_qty,
-                'product_uom_id': self.purchase_uom_id.id,
+                'uom_id': self.purchase_uom_id.id,
                 'price_unit': (self.total_cost / self.purchase_qty
                                if self.purchase_qty else 0.0),
                 'name': _('Batch: %s', self.name),

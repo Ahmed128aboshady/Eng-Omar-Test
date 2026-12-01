@@ -67,7 +67,7 @@ class FarmProduction(models.Model):
             'description_picking': _('Production: %s', self.name),
             'product_id': self.product_id.id,
             'product_uom_qty': self.quantity,
-            'product_uom': self.product_id.uom_id.id,
+            'uom_id': self.product_id.uom_id.id,
             'location_id': prod_location.id,
             'location_dest_id': dest.id,
             'company_id': self.company_id.id,

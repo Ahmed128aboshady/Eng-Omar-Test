@@ -91,7 +91,7 @@ class FarmSlaughter(models.Model):
                           ref=self.name, prod=out.product_id.display_name),
                 'product_id': out.product_id.id,
                 'product_uom_qty': out.quantity,
-                'product_uom': out.product_id.uom_id.id,
+                'uom_id': out.product_id.uom_id.id,
                 'location_id': prod_location.id,
                 'location_dest_id': dest.id,
                 'company_id': self.company_id.id,

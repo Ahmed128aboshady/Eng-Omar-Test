@@ -97,7 +97,7 @@ class FarmHealth(models.Model):
             'description_picking': _('Medicine: %s', self.name),
             'product_id': self.medicine_product_id.id,
             'product_uom_qty': self.medicine_qty,
-            'product_uom': self.medicine_product_id.uom_id.id,
+            'uom_id': self.medicine_product_id.uom_id.id,
             'location_id': self.source_location_id.id,
             'location_dest_id': dest.id,
             'company_id': self.company_id.id,
@@ -110,7 +110,7 @@ class FarmHealth(models.Model):
             self.env['stock.move.line'].create({
                 'move_id': move.id,
                 'product_id': self.medicine_product_id.id,
-                'product_uom_id': self.medicine_product_id.uom_id.id,
+                'uom_id': self.medicine_product_id.uom_id.id,
                 'location_id': self.source_location_id.id,
                 'location_dest_id': dest.id,
                 'quantity': self.medicine_qty,

@@ -1,4 +1,4 @@
-id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+id,name,model_id:id,group_id:id,for_read,for_write,for_create,for_unlink
 access_coa_checkbook_user,coa.checkbook.user,model_coa_checkbook,account.group_account_invoice,1,1,1,1
 access_coa_check_leaf_user,coa.check.leaf.user,model_coa_check_leaf,account.group_account_invoice,1,1,1,1
 access_coa_check_user,coa.check.user,model_coa_check,account.group_account_invoice,1,1,1,1

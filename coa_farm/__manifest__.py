@@ -33,7 +33,7 @@ and breeding operations:
     ],
     'data': [
         'security/farm_security.xml',
-        'security/ir.model.access.csv',
+        'security/ir.access.csv',
         'data/farm_sequence.xml',
         'data/farm_data.xml',
         'views/farm_config_views.xml',
