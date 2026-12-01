@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="group_farm_user" model="res.groups">
+        <field name="name">Farm / User</field>
+    </record>
+    <record id="group_farm_manager" model="res.groups">
+        <field name="name">Farm / Manager</field>
+        <field name="implied_ids" eval="[(4, ref('group_farm_user'))]"/>
+    </record>
+</odoo>

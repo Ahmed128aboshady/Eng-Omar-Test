@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_farm_animal_form" model="ir.ui.view">
+        <field name="name">farm.animal.form</field><field name="model">farm.animal</field>
+        <field name="arch" type="xml">
+            <form string="Animal">
+                <header>
+                    <button name="action_open_sell_wizard" type="object" string="Sell Animal" class="btn-primary"
+                            invisible="state in ('sold', 'slaughtered', 'dead')"/>
+                    <field name="state" widget="statusbar" statusbar_visible="newborn,growing,productive,sold,slaughtered"/>
+                </header>
+                <sheet>
+                    <div class="oe_button_box" name="button_box">
+                        <button name="action_view_offspring" type="object" class="oe_stat_button" icon="fa-child" invisible="offspring_count == 0">
+                            <field name="offspring_count" widget="statinfo" string="Offspring"/>
+                        </button>
+                        <button name="action_record_weight" type="object" class="oe_stat_button" icon="fa-balance-scale">
+                            <div class="o_stat_info"><field name="current_weight" class="o_stat_value"/><span class="o_stat_text">kg</span></div>
+                        </button>
+                    </div>
+                    <div class="oe_title"><label for="name"/><h1><field name="name" readonly="1"/></h1></div>
+                    <group>
+                        <group string="Identification">
+                            <field name="tag_number"/><field name="species_id"/><field name="breed_id"/><field name="gender"/>
+                        </group>
+                        <group string="Dates &amp; Cost Center">
+                            <field name="birth_date"/><field name="acquisition_date"/><field name="location_id"/>
+                            <field name="herd_id"/><field name="analytic_account_id" readonly="1"/>
+                            <field name="product_id"/><field name="batch_id"/>
+                            <field name="sale_order_id" readonly="1" invisible="not sale_order_id"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Cost &amp; Margin" name="cost">
+                            <group>
+                                <group string="Cost Breakdown">
+                                    <field name="acquisition_cost"/>
+                                    <field name="feed_cost"/>
+                                    <field name="health_cost"/>
+                                    <field name="care_expense_cost"/>
+                                    <field name="capitalized_cost"/>
+                                    <field name="total_cost" class="fw-bold"/>
+                                </group>
+                                <group string="Sale &amp; Profit">
+                                    <field name="sale_price"/>
+                                    <field name="profit"/>
+                                    <field name="currency_id" invisible="1"/>
+                                </group>
+                            </group>
+                            <field name="cost_line_ids" readonly="1">
+                                <list>
+                                    <field name="date"/>
+                                    <field name="cost_type"/>
+                                    <field name="description"/>
+                                    <field name="amount" sum="Total"/>
+                                    <field name="analytic_line_id"/>
+                                    <field name="currency_id" column_invisible="1"/>
+                                </list>
+                            </field>
+                        </page>
+                        <page string="Feeding" name="feeding">
+                            <field name="feeding_ids" readonly="1"><list><field name="date"/><field name="feed_product_id"/><field name="quantity"/><field name="cost"/><field name="state"/></list></field>
+                        </page>
+                        <page string="Health" name="health">
+                            <field name="health_ids" readonly="1"><list><field name="date"/><field name="health_type"/><field name="medicine_product_id"/><field name="total_cost"/><field name="state"/></list></field>
+                        </page>
+                        <page string="Weights" name="weights">
+                            <field name="weight_ids"><list editable="bottom"><field name="date"/><field name="weight"/><field name="note"/></list></field>
+                        </page>
+                        <page string="Lineage" name="lineage">
+                            <group><field name="mother_id"/><field name="father_id"/><field name="breeding_id"/></group>
+                        </page>
+                        <page string="Production" name="production">
+                            <field name="production_ids" readonly="1"><list><field name="date"/><field name="product_id"/><field name="quantity"/><field name="state"/></list></field>
+                        </page>
+                    </notebook>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_farm_animal_list" model="ir.ui.view">
+        <field name="name">farm.animal.list</field><field name="model">farm.animal</field>
+        <field name="arch" type="xml">
+            <list string="Animals">
+                <header>
+                    <button name="action_open_sell_wizard" type="object" string="Sell Selected Animals" class="btn-primary"/>
+                </header>
+                <field name="name"/>
+                <field name="tag_number"/>
+                <field name="species_id"/>
+                <field name="breed_id"/>
+                <field name="gender"/>
+                <field name="herd_id"/>
+                <field name="analytic_account_id"/>
+                <field name="current_weight"/>
+                <field name="acquisition_cost" sum="Total"/>
+                <field name="capitalized_cost" sum="Total"/>
+                <field name="total_cost" sum="Total"/>
+                <field name="sale_price" sum="Total"/>
+                <field name="state" widget="badge" decoration-success="state == 'sold'" decoration-info="state == 'growing'"/>
+                <field name="currency_id" column_invisible="1"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_farm_animal_search" model="ir.ui.view">
+        <field name="name">farm.animal.search</field><field name="model">farm.animal</field>
+        <field name="arch" type="xml">
+            <search string="Search">
+                <field name="name"/>
+                <field name="tag_number"/>
+                <field name="species_id"/>
+                <field name="herd_id"/>
+                <separator/>
+                <filter name="active_stock" string="Available for Sale" domain="[('state', 'not in', ('sold', 'slaughtered', 'dead'))]"/>
+                <filter name="sold" string="Sold" domain="[('state', '=', 'sold')]"/>
+                <separator/>
+                <filter name="females" string="Females" domain="[('gender', '=', 'female')]"/>
+                <filter name="males" string="Males" domain="[('gender', '=', 'male')]"/>
+                <separator/>
+                <group>
+                    <filter name="grp_species" string="Species" context="{'group_by': 'species_id'}"/>
+                    <filter name="grp_herd" string="Herd" context="{'group_by': 'herd_id'}"/>
+                    <filter name="grp_state" string="Status" context="{'group_by': 'state'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_farm_animal" model="ir.actions.act_window">
+        <field name="name">Animals</field><field name="res_model">farm.animal</field><field name="view_mode">list,form</field>
+        <field name="search_view_id" ref="view_farm_animal_search"/>
+    </record>
+</odoo>

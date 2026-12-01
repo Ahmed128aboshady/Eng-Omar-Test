@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_farm_root" name="Farm Management" sequence="50"
+              web_icon="coa_farm,static/description/icon.png"/>
+
+    <menuitem id="menu_farm_animals" name="Animals" parent="menu_farm_root" sequence="10"/>
+    <menuitem id="menu_farm_animal_list" name="Animals" parent="menu_farm_animals" action="action_farm_animal" sequence="10"/>
+    <menuitem id="menu_farm_herd_mi" name="Herds" parent="menu_farm_animals" action="action_farm_herd" sequence="15"/>
+    <menuitem id="menu_farm_batch_mi" name="Purchase Batches" parent="menu_farm_animals" action="action_farm_batch" sequence="18"/>
+    <menuitem id="menu_farm_sell_mi" name="Sell Live Animals" parent="menu_farm_animals" action="action_farm_sell_animals" sequence="19"/>
+    <menuitem id="menu_farm_breeding_mi" name="Breeding" parent="menu_farm_animals" action="action_farm_breeding" sequence="20"/>
+
+    <menuitem id="menu_farm_operations" name="Operations" parent="menu_farm_root" sequence="20"/>
+    <menuitem id="menu_farm_feeding_mi" name="Feeding" parent="menu_farm_operations" action="action_farm_feeding" sequence="10"/>
+    <menuitem id="menu_farm_health_mi" name="Health &amp; Vet" parent="menu_farm_operations" action="action_farm_health" sequence="15"/>
+    <menuitem id="menu_farm_expense_mi" name="Care &amp; Overhead" parent="menu_farm_operations" action="action_farm_expense" sequence="18"/>
+    <menuitem id="menu_farm_production_mi" name="Production" parent="menu_farm_operations" action="action_farm_production" sequence="20"/>
+    <menuitem id="menu_farm_slaughter_mi" name="Slaughter" parent="menu_farm_operations" action="action_farm_slaughter" sequence="30"/>
+
+    <menuitem id="menu_farm_reports" name="Reports" parent="menu_farm_root" sequence="30"/>
+    <menuitem id="menu_farm_profit_mi" name="Animal Profitability" parent="menu_farm_reports" action="action_farm_profit_report" sequence="10"/>
+
+    <menuitem id="menu_farm_config" name="Configuration" parent="menu_farm_root" sequence="90" groups="coa_farm.group_farm_manager"/>
+    <menuitem id="menu_farm_species_mi" name="Species" parent="menu_farm_config" action="action_farm_species" sequence="10"/>
+    <menuitem id="menu_farm_breed_mi" name="Breeds" parent="menu_farm_config" action="action_farm_breed" sequence="20"/>
+</odoo>

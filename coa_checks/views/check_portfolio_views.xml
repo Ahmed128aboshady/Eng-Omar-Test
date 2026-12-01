@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_coa_check_portfolio_form" model="ir.ui.view">
+        <field name="name">coa.check.portfolio.form</field>
+        <field name="model">coa.check.portfolio</field>
+        <field name="arch" type="xml">
+            <form string="Check Portfolio">
+                <header>
+                    <button name="action_confirm_portfolio" type="object" string="Confirm Portfolio"
+                            class="btn-primary" invisible="state != 'draft'"/>
+                    <button name="action_submit_bank" type="object" string="Send to Bank"
+                            class="btn-primary" invisible="portfolio_type != 'inbound' or state != 'in_portfolio'"/>
+                    <button name="action_clear_all" type="object" string="Clear / Collect All"
+                            class="btn-primary" invisible="state not in ('in_portfolio', 'submitted')"/>
+                    <field name="state" widget="statusbar"/>
+                </header>
+                <sheet>
+                    <div class="oe_title"><h1><field name="name" readonly="1"/></h1></div>
+                    <group>
+                        <group>
+                            <field name="portfolio_type" widget="radio"/>
+                            <field name="date"/>
+                            <field name="journal_id"/>
+                            <field name="company_id" groups="base.group_multi_company"/>
+                        </group>
+                        <group>
+                            <field name="check_count"/>
+                            <field name="total_amount"/>
+                            <field name="currency_id" invisible="1"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Checks in Portfolio" name="checks">
+                            <field name="check_ids" context="{'default_direction': portfolio_type, 'default_journal_id': journal_id, 'default_portfolio_id': id}">
+                                <list>
+                                    <field name="name"/>
+                                    <field name="check_number"/>
+                                    <field name="partner_id"/>
+                                    <field name="due_date"/>
+                                    <field name="amount" sum="Total"/>
+                                    <field name="state" widget="badge"/>
+                                    <field name="currency_id" column_invisible="1"/>
+                                </list>
+                            </field>
+                        </page>
+                        <page string="Notes" name="notes">
+                            <field name="note"/>
+                        </page>
+                    </notebook>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_coa_check_portfolio_list" model="ir.ui.view">
+        <field name="name">coa.check.portfolio.list</field>
+        <field name="model">coa.check.portfolio</field>
+        <field name="arch" type="xml">
+            <list string="Check Portfolios">
+                <field name="name"/>
+                <field name="portfolio_type"/>
+                <field name="date"/>
+                <field name="journal_id"/>
+                <field name="check_count"/>
+                <field name="total_amount" sum="Total"/>
+                <field name="state" widget="badge" decoration-success="state == 'done'"/>
+                <field name="currency_id" column_invisible="1"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="action_coa_check_portfolio_in" model="ir.actions.act_window">
+        <field name="name">Inbound Portfolios (حافظة قبض)</field>
+        <field name="res_model">coa.check.portfolio</field>
+        <field name="view_mode">list,form</field>
+        <field name="domain">[('portfolio_type', '=', 'inbound')]</field>
+        <field name="context">{'default_portfolio_type': 'inbound'}</field>
+    </record>
+
+    <record id="action_coa_check_portfolio_out" model="ir.actions.act_window">
+        <field name="name">Outbound Portfolios (حافظة صرف)</field>
+        <field name="res_model">coa.check.portfolio</field>
+        <field name="view_mode">list,form</field>
+        <field name="domain">[('portfolio_type', '=', 'outbound')]</field>
+        <field name="context">{'default_portfolio_type': 'outbound'}</field>
+    </record>
+</odoo>

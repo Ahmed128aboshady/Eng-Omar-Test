@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_coa_checks_root" name="Checks &amp; Portfolios" sequence="45"/>
+    <menuitem id="menu_coa_checkbooks" name="Checkbooks (دفاتر الشيكات)" parent="menu_coa_checks_root" action="action_coa_checkbook" sequence="10"/>
+    <menuitem id="menu_coa_portfolio_in" name="Inbound Portfolios (حافظة قبض)" parent="menu_coa_checks_root" action="action_coa_check_portfolio_in" sequence="20"/>
+    <menuitem id="menu_coa_portfolio_out" name="Outbound Portfolios (حافظة صرف)" parent="menu_coa_checks_root" action="action_coa_check_portfolio_out" sequence="30"/>
+    <menuitem id="menu_coa_all_checks" name="All Checks" parent="menu_coa_checks_root" action="action_coa_check" sequence="40"/>
+</odoo>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="seq_coa_check" model="ir.sequence">
+        <field name="name">Bank Check</field>
+        <field name="code">coa.check</field>
+        <field name="prefix">CHK/</field>
+        <field name="padding">5</field>
+    </record>
+    <record id="seq_coa_check_portfolio_in" model="ir.sequence">
+        <field name="name">Inbound Check Portfolio</field>
+        <field name="code">coa.check.portfolio.in</field>
+        <field name="prefix">PORT-IN/</field>
+        <field name="padding">5</field>
+    </record>
+    <record id="seq_coa_check_portfolio_out" model="ir.sequence">
+        <field name="name">Outbound Check Portfolio</field>
+        <field name="code">coa.check.portfolio.out</field>
+        <field name="prefix">PORT-OUT/</field>
+        <field name="padding">5</field>
+    </record>
+</odoo>

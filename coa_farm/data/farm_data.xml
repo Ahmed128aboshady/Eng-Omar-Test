@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="species_cattle" model="farm.species">
+        <field name="name">Cattle</field><field name="code">CATTLE</field><field name="gestation_days">283</field>
+    </record>
+    <record id="species_sheep" model="farm.species">
+        <field name="name">Sheep</field><field name="code">SHEEP</field><field name="gestation_days">152</field>
+    </record>
+    <record id="species_goat" model="farm.species">
+        <field name="name">Goat</field><field name="code">GOAT</field><field name="gestation_days">150</field>
+    </record>
+</odoo>

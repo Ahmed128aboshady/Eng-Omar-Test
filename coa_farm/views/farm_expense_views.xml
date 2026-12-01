@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_farm_expense_form" model="ir.ui.view">
+        <field name="name">farm.expense.form</field>
+        <field name="model">farm.expense</field>
+        <field name="arch" type="xml">
+            <form string="Care &amp; Overhead Expense">
+                <header>
+                    <button name="action_confirm" type="object" string="Allocate to Animals" class="btn-primary" invisible="state == 'done'"/>
+                    <field name="state" widget="statusbar"/>
+                </header>
+                <sheet>
+                    <div class="oe_title"><h1><field name="name" readonly="1"/></h1></div>
+                    <group>
+                        <group>
+                            <field name="date"/>
+                            <field name="expense_category"/>
+                            <field name="target_type" widget="radio"/>
+                            <field name="animal_id" invisible="target_type != 'animal'" required="target_type == 'animal'"/>
+                            <field name="herd_id" invisible="target_type != 'herd'" required="target_type == 'herd'"/>
+                            <field name="location_id" invisible="target_type != 'location'" required="target_type == 'location'"/>
+                        </group>
+                        <group>
+                            <field name="partner_id"/>
+                            <field name="description"/>
+                            <field name="amount"/>
+                            <field name="allocated_count" invisible="state != 'done'"/>
+                            <field name="cost_per_head" invisible="state != 'done'"/>
+                            <field name="currency_id" invisible="1"/>
+                        </group>
+                    </group>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+    <record id="view_farm_expense_list" model="ir.ui.view">
+        <field name="name">farm.expense.list</field>
+        <field name="model">farm.expense</field>
+        <field name="arch" type="xml">
+            <list string="Care &amp; Overhead Expenses">
+                <field name="name"/><field name="date"/><field name="expense_category"/>
+                <field name="target_type"/><field name="description"/>
+                <field name="amount" sum="Total"/><field name="allocated_count"/><field name="cost_per_head"/>
+                <field name="state" widget="badge" decoration-success="state == 'done'"/>
+            </list>
+        </field>
+    </record>
+    <record id="action_farm_expense" model="ir.actions.act_window">
+        <field name="name">Care &amp; Overhead</field>
+        <field name="res_model">farm.expense</field>
+        <field name="view_mode">list,form</field>
+    </record>
+</odoo>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_farm_breeding_form" model="ir.ui.view">
+        <field name="name">farm.breeding.form</field><field name="model">farm.breeding</field>
+        <field name="arch" type="xml">
+            <form string="Breeding Cycle">
+                <header>
+                    <button name="action_confirm_pregnancy" type="object" string="Confirm Pregnancy" class="btn-primary" invisible="state != 'inseminated'"/>
+                    <button name="action_register_birth" type="object" string="Register Birth" class="btn-primary" invisible="state not in ('inseminated','confirmed')"/>
+                    <button name="action_mark_failed" type="object" string="Failed" invisible="state in ('born','failed')"/>
+                    <field name="state" widget="statusbar"/>
+                </header>
+                <sheet>
+                    <div class="oe_title"><h1><field name="name" readonly="1"/></h1></div>
+                    <group>
+                        <group><field name="mother_id"/><field name="father_id"/><field name="species_id"/></group>
+                        <group><field name="insemination_date"/><field name="expected_birth_date"/><field name="actual_birth_date"/><field name="offspring_count_actual"/></group>
+                    </group>
+                    <field name="note" placeholder="Notes..."/>
+                    <field name="offspring_ids" readonly="1"><list><field name="name"/><field name="gender"/><field name="birth_date"/></list></field>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+    <record id="view_farm_breeding_list" model="ir.ui.view">
+        <field name="name">farm.breeding.list</field><field name="model">farm.breeding</field>
+        <field name="arch" type="xml">
+            <list string="Breeding"><field name="name"/><field name="mother_id"/><field name="father_id"/><field name="insemination_date"/><field name="expected_birth_date"/>
+                <field name="state" widget="badge" decoration-success="state == 'born'" decoration-info="state == 'confirmed'"/></list>
+        </field>
+    </record>
+    <record id="action_farm_breeding" model="ir.actions.act_window">
+        <field name="name">Breeding</field><field name="res_model">farm.breeding</field><field name="view_mode">list,form</field>
+    </record>
+</odoo>

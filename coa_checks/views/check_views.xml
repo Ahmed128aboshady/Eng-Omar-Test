@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_coa_check_form" model="ir.ui.view">
+        <field name="name">coa.check.form</field>
+        <field name="model">coa.check</field>
+        <field name="arch" type="xml">
+            <form string="Check">
+                <header>
+                    <button name="action_receive_in_portfolio" type="object" string="Confirm into Portfolio"
+                            class="btn-primary" invisible="state != 'draft'"/>
+                    <button name="action_send_to_collection" type="object" string="Send to Collection"
+                            class="btn-primary" invisible="direction != 'inbound' or state != 'in_portfolio'"/>
+                    <button name="action_collect" type="object" string="Collect in Bank"
+                            class="btn-primary" invisible="direction != 'inbound' or state not in ('in_portfolio', 'under_collection')"/>
+                    <button name="action_bounce" type="object" string="Mark Bounced"
+                            invisible="direction != 'inbound' or state not in ('in_portfolio', 'under_collection')"/>
+                    <button name="action_pay_check" type="object" string="Clear / Pay from Bank"
+                            class="btn-primary" invisible="direction != 'outbound' or state != 'in_portfolio'"/>
+                    <button name="action_cancel" type="object" string="Cancel"
+                            invisible="state in ('collected', 'paid', 'cancelled')"/>
+                    <field name="state" widget="statusbar" statusbar_visible="draft,in_portfolio,under_collection,collected,paid"/>
+                </header>
+                <sheet>
+                    <div class="oe_button_box" name="button_box">
+                        <button name="action_view_moves" type="object" class="oe_stat_button" icon="fa-book" invisible="move_count == 0">
+                            <field name="move_count" widget="statinfo" string="Journal Entries"/>
+                        </button>
+                    </div>
+                    <div class="oe_title"><h1><field name="name" readonly="1"/></h1></div>
+                    <group>
+                        <group string="Check Details">
+                            <field name="direction" widget="radio"/>
+                            <field name="portfolio_id"/>
+                            <field name="journal_id"/>
+                            <field name="checkbook_id" invisible="direction != 'outbound'"/>
+                            <field name="leaf_id" invisible="direction != 'outbound' or not checkbook_id"/>
+                            <field name="check_number"/>
+                            <field name="bank_name" invisible="direction != 'inbound'"/>
+                        </group>
+                        <group string="Partner &amp; Dates">
+                            <field name="partner_id"/>
+                            <field name="issue_date"/>
+                            <field name="due_date"/>
+                            <field name="amount"/>
+                            <field name="analytic_distribution" widget="analytic_distribution"/>
+                            <field name="memo"/>
+                            <field name="currency_id" invisible="1"/>
+                            <field name="company_id" groups="base.group_multi_company"/>
+                        </group>
+                    </group>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_coa_check_list" model="ir.ui.view">
+        <field name="name">coa.check.list</field>
+        <field name="model">coa.check</field>
+        <field name="arch" type="xml">
+            <list string="Checks">
+                <field name="name"/>
+                <field name="direction"/>
+                <field name="check_number"/>
+                <field name="partner_id"/>
+                <field name="journal_id"/>
+                <field name="portfolio_id"/>
+                <field name="issue_date"/>
+                <field name="due_date"/>
+                <field name="amount" sum="Total"/>
+                <field name="state" widget="badge"
+                       decoration-success="state in ('collected', 'paid')"
+                       decoration-info="state in ('in_portfolio', 'under_collection')"
+                       decoration-danger="state == 'bounced'"/>
+                <field name="currency_id" column_invisible="1"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_coa_check_search" model="ir.ui.view">
+        <field name="name">coa.check.search</field>
+        <field name="model">coa.check</field>
+        <field name="arch" type="xml">
+            <search string="Checks">
+                <field name="name"/>
+                <field name="check_number"/>
+                <field name="partner_id"/>
+                <field name="portfolio_id"/>
+                <filter name="inbound" string="Inbound (Receivable)" domain="[('direction', '=', 'inbound')]"/>
+                <filter name="outbound" string="Outbound (Payable)" domain="[('direction', '=', 'outbound')]"/>
+                <separator/>
+                <filter name="in_portfolio" string="In Portfolio" domain="[('state', '=', 'in_portfolio')]"/>
+                <filter name="under_collection" string="Under Collection" domain="[('state', '=', 'under_collection')]"/>
+                <group>
+                    <filter name="grp_dir" string="Type" context="{'group_by': 'direction'}"/>
+                    <filter name="grp_state" string="Status" context="{'group_by': 'state'}"/>
+                    <filter name="grp_due" string="Due Date" context="{'group_by': 'due_date'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_coa_check" model="ir.actions.act_window">
+        <field name="name">All Checks</field>
+        <field name="res_model">coa.check</field>
+        <field name="view_mode">list,form</field>
+        <field name="search_view_id" ref="view_coa_check_search"/>
+    </record>
+</odoo>

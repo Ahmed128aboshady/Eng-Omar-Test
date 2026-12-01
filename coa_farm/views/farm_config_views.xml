@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Add "Farm" tab to the product form -->
+    <record id="view_product_template_farm_animal" model="ir.ui.view">
+        <field name="name">product.template.farm.animal</field>
+        <field name="model">product.template</field>
+        <field name="inherit_id" ref="product.product_template_only_form_view"/>
+        <field name="arch" type="xml">
+            <xpath expr="//notebook/page[@name='purchase']" position="after">
+                <page string="Farm" name="farm" groups="coa_farm.group_farm_user">
+                    <group string="Farm Management">
+                        <field name="is_farm_animal" widget="boolean_toggle"/>
+                    </group>
+                </page>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="res_config_settings_farm" model="ir.ui.view">
+        <field name="name">res.config.settings.farm</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="account.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//app[@name='account']" position="inside">
+                <block title="Farm Management" id="farm_accounting">
+                    <setting string="Farm Accounts" help="Accounting configuration for farm operations">
+                        <field name="farm_journal_id"/>
+                        <field name="farm_analytic_plan_id"/>
+                        <field name="farm_feed_expense_account_id"/>
+                        <field name="farm_production_income_account_id"/>
+                        <field name="farm_livestock_asset_account_id"/>
+                        <field name="farm_loss_location_id"/>
+                        <field name="farm_landed_cost_product_id"/>
+                    </setting>
+                </block>
+            </xpath>
+        </field>
+    </record>
+</odoo>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_farm_species_list" model="ir.ui.view">
+        <field name="name">farm.species.list</field><field name="model">farm.species</field>
+        <field name="arch" type="xml"><list string="Species" editable="bottom"><field name="name"/><field name="code"/><field name="gestation_days"/></list></field>
+    </record>
+    <record id="action_farm_species" model="ir.actions.act_window">
+        <field name="name">Species</field><field name="res_model">farm.species</field><field name="view_mode">list,form</field>
+    </record>
+    <record id="view_farm_breed_list" model="ir.ui.view">
+        <field name="name">farm.breed.list</field><field name="model">farm.breed</field>
+        <field name="arch" type="xml"><list string="Breeds" editable="bottom"><field name="name"/><field name="species_id"/><field name="code"/></list></field>
+    </record>
+    <record id="action_farm_breed" model="ir.actions.act_window">
+        <field name="name">Breeds</field><field name="res_model">farm.breed</field><field name="view_mode">list,form</field>
+    </record>
+</odoo>

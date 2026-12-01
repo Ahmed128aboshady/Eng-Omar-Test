@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="seq_farm_animal" model="ir.sequence">
+        <field name="name">Farm Animal</field><field name="code">farm.animal</field>
+        <field name="prefix">ANM/</field><field name="padding">5</field>
+    </record>
+    <record id="seq_farm_batch" model="ir.sequence">
+        <field name="name">Farm Batch</field><field name="code">farm.batch</field>
+        <field name="prefix">BATCH/</field><field name="padding">5</field>
+    </record>
+    <record id="seq_farm_breeding" model="ir.sequence">
+        <field name="name">Farm Breeding</field><field name="code">farm.breeding</field>
+        <field name="prefix">BRD/</field><field name="padding">5</field>
+    </record>
+    <record id="seq_farm_feeding" model="ir.sequence">
+        <field name="name">Farm Feeding</field><field name="code">farm.feeding</field>
+        <field name="prefix">FED/</field><field name="padding">5</field>
+    </record>
+    <record id="seq_farm_health" model="ir.sequence">
+        <field name="name">Farm Health</field><field name="code">farm.health</field>
+        <field name="prefix">HLT/</field><field name="padding">5</field>
+    </record>
+    <record id="seq_farm_expense" model="ir.sequence">
+        <field name="name">Farm Care Expense</field><field name="code">farm.expense</field>
+        <field name="prefix">FEXP/</field><field name="padding">5</field>
+    </record>
+    <record id="seq_farm_production" model="ir.sequence">
+        <field name="name">Farm Production</field><field name="code">farm.production</field>
+        <field name="prefix">PRD/</field><field name="padding">5</field>
+    </record>
+    <record id="seq_farm_slaughter" model="ir.sequence">
+        <field name="name">Farm Slaughter</field><field name="code">farm.slaughter</field>
+        <field name="prefix">SLG/</field><field name="padding">5</field>
+    </record>
+</odoo>

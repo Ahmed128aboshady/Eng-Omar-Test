@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_farm_production_form" model="ir.ui.view">
+        <field name="name">farm.production.form</field><field name="model">farm.production</field>
+        <field name="arch" type="xml">
+            <form string="Production">
+                <header>
+                    <button name="action_confirm" type="object" string="Confirm &amp; Receive" class="btn-primary" invisible="state == 'done'"/>
+                    <field name="state" widget="statusbar"/>
+                </header>
+                <sheet>
+                    <div class="oe_title"><h1><field name="name" readonly="1"/></h1></div>
+                    <group>
+                        <group><field name="date"/><field name="animal_id"/><field name="location_id"/></group>
+                        <group><field name="product_id"/><field name="quantity"/><field name="uom_id"/><field name="dest_location_id"/></group>
+                    </group>
+                    <field name="stock_move_id" readonly="1" invisible="not stock_move_id"/>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+    <record id="view_farm_production_list" model="ir.ui.view">
+        <field name="name">farm.production.list</field><field name="model">farm.production</field>
+        <field name="arch" type="xml">
+            <list string="Production"><field name="name"/><field name="date"/><field name="animal_id"/><field name="product_id"/><field name="quantity"/>
+                <field name="state" widget="badge" decoration-success="state == 'done'"/></list>
+        </field>
+    </record>
+    <record id="action_farm_production" model="ir.actions.act_window">
+        <field name="name">Production</field><field name="res_model">farm.production</field><field name="view_mode">list,form</field>
+    </record>
+</odoo>

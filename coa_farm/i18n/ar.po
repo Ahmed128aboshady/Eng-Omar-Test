@@ -1,0 +1,1632 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* coa_farm
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-29 00:00+0000\n"
+"PO-Revision-Date: 2026-09-29 00:00+0000\n"
+"Last-Translator: Community of Accounts (COA)\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+
+#. module: coa_farm
+#. odoo-python
+#: code:addons/coa_farm/models/farm_batch.py:0
+msgid "A PO was already created for this batch."
+msgstr "تم إنشاء أمر شراء لهذه الدفعة بالفعل."
+
+#. module: coa_farm
+#: model_terms:ir.ui.view,arch_db:coa_farm.res_config_settings_farm
+msgid "Accounting configuration for farm operations"
+msgstr "إعدادات المحاسبة لعمليات المزرعة"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_batch__accumulated_cost
+msgid "Accumulated Cost"
+msgstr "التكلفة المتراكمة"
+
+#. module: coa_farm
+#: model:ir.model.fields,help:coa_farm.field_farm_animal__capitalized_cost
+msgid "Accumulated feed and medicine cost capitalized via Landed Cost."
+msgstr "تكلفة الأعلاف والأدوية المتراكمة التي تمت رسملتها عبر التكاليف الإضافية."
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal__acquisition_cost
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal_profit_report__acquisition_cost
+msgid "Acquisition Cost"
+msgstr "تكلفة الاقتناء"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal__acquisition_date
+msgid "Acquisition Date"
+msgstr "تاريخ الاقتناء"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal__message_needaction
+#: model:ir.model.fields,field_description:coa_farm.field_farm_batch__message_needaction
+#: model:ir.model.fields,field_description:coa_farm.field_farm_breeding__message_needaction
+#: model:ir.model.fields,field_description:coa_farm.field_farm_feeding__message_needaction
+#: model:ir.model.fields,field_description:coa_farm.field_farm_health__message_needaction
+#: model:ir.model.fields,field_description:coa_farm.field_farm_production__message_needaction
+#: model:ir.model.fields,field_description:coa_farm.field_farm_slaughter__message_needaction
+msgid "Action Needed"
+msgstr "إجراء مطلوب"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal__active
+#: model:ir.model.fields,field_description:coa_farm.field_farm_breed__active
+#: model:ir.model.fields,field_description:coa_farm.field_farm_herd__active
+#: model:ir.model.fields,field_description:coa_farm.field_farm_species__active
+msgid "Active"
+msgstr "نشط"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal__activity_ids
+#: model:ir.model.fields,field_description:coa_farm.field_farm_batch__activity_ids
+msgid "Activities"
+msgstr "الأنشطة"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal__activity_exception_decoration
+#: model:ir.model.fields,field_description:coa_farm.field_farm_batch__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "زخرفة استثناء النشاط"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal__activity_state
+#: model:ir.model.fields,field_description:coa_farm.field_farm_batch__activity_state
+msgid "Activity State"
+msgstr "حالة النشاط"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal__activity_type_icon
+#: model:ir.model.fields,field_description:coa_farm.field_farm_batch__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "أيقونة نوع النشاط"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_breeding__actual_birth_date
+msgid "Actual Birth Date"
+msgstr "تاريخ الولادة الفعلي"
+
+#. module: coa_farm
+#. odoo-python
+#: code:addons/coa_farm/models/farm_slaughter.py:0
+msgid "Add output products first."
+msgstr "أضف المنتجات الناتجة أولاً."
+
+#. module: coa_farm
+#: model:ir.model.fields.selection,name:coa_farm.selection__farm_animal__activity_exception_decoration__warning
+#: model:ir.model.fields.selection,name:coa_farm.selection__farm_batch__activity_exception_decoration__warning
+msgid "Alert"
+msgstr "تنبيه"
+
+#. module: coa_farm
+#. odoo-python
+#: code:addons/coa_farm/models/farm_animal.py:0
+msgid "An animal cannot be its own father."
+msgstr "لا يمكن أن يكون الحيوان أباً لنفسه."
+
+#. module: coa_farm
+#. odoo-python
+#: code:addons/coa_farm/models/farm_animal.py:0
+msgid "An animal cannot be its own mother."
+msgstr "لا يمكن أن يكون الحيوان أماً لنفسه."
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal__analytic_account_id
+#: model:ir.model.fields,field_description:coa_farm.field_farm_batch__analytic_account_id
+#: model:ir.model.fields,field_description:coa_farm.field_farm_herd__analytic_account_id
+msgid "Analytic Account"
+msgstr "الحساب التحليلي"
+
+#. module: coa_farm
+#: model:ir.model,name:coa_farm.model_farm_animal
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal_profit_report__animal_id
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal_weight__animal_id
+#: model:ir.model.fields,field_description:coa_farm.field_farm_feeding__animal_id
+#: model:ir.model.fields,field_description:coa_farm.field_farm_health__animal_id
+#: model:ir.model.fields,field_description:coa_farm.field_farm_production__animal_id
+#: model:ir.model.fields,field_description:coa_farm.field_farm_slaughter__animal_id
+#: model_terms:ir.ui.view,arch_db:coa_farm.view_farm_animal_form
+msgid "Animal"
+msgstr "الحيوان"
+
+#. module: coa_farm
+#: model:ir.model,name:coa_farm.model_farm_breed
+msgid "Animal Breed"
+msgstr "سلالة الحيوان"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_slaughter__animal_cost
+msgid "Animal Cost"
+msgstr "تكلفة الحيوان"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_batch__animal_count
+msgid "Animal Count"
+msgstr "عدد الحيوانات"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_batch__product_id
+msgid "Animal Product"
+msgstr "منتج الحيوان"
+
+#. module: coa_farm
+#: model:ir.actions.act_window,name:coa_farm.action_farm_profit_report
+#: model:ir.ui.menu,name:coa_farm.menu_farm_profit_mi
+#: model_terms:ir.ui.view,arch_db:coa_farm.view_farm_profit_graph
+#: model_terms:ir.ui.view,arch_db:coa_farm.view_farm_profit_list
+#: model_terms:ir.ui.view,arch_db:coa_farm.view_farm_profit_pivot
+msgid "Animal Profitability"
+msgstr "ربحية الحيوانات"
+
+#. module: coa_farm
+#: model:ir.model,name:coa_farm.model_farm_animal_profit_report
+msgid "Animal Profitability Report"
+msgstr "تقرير ربحية الحيوانات"
+
+#. module: coa_farm
+#: model:ir.model,name:coa_farm.model_farm_batch
+msgid "Animal Purchase Batch"
+msgstr "دفعة شراء حيوانات"
+
+#. module: coa_farm
+#: model:ir.model,name:coa_farm.model_farm_species
+msgid "Animal Species"
+msgstr "أنواع الحيوانات"
+
+#. module: coa_farm
+#: model:ir.model,name:coa_farm.model_farm_animal_weight
+msgid "Animal Weight Log"
+msgstr "سجل أوزان الحيوان"
+
+#. module: coa_farm
+#: model:ir.actions.act_window,name:coa_farm.action_farm_animal
+#: model:ir.model.fields,field_description:coa_farm.field_farm_batch__animal_ids
+#: model:ir.model.fields,field_description:coa_farm.field_farm_herd__animal_count
+#: model:ir.model.fields,field_description:coa_farm.field_farm_herd__animal_ids
+#: model:ir.ui.menu,name:coa_farm.menu_farm_animal_list
+#: model:ir.ui.menu,name:coa_farm.menu_farm_animals
+#: model_terms:ir.ui.view,arch_db:coa_farm.view_farm_animal_list
+msgid "Animals"
+msgstr "الحيوانات"
+
+#. module: coa_farm
+#. odoo-python
+#: code:addons/coa_farm/models/farm_batch.py:0
+msgid "Animals were already generated."
+msgstr "تم إنشاء الحيوانات بالفعل."
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal__message_attachment_count
+#: model:ir.model.fields,field_description:coa_farm.field_farm_batch__message_attachment_count
+#: model:ir.model.fields,field_description:coa_farm.field_farm_breeding__message_attachment_count
+#: model:ir.model.fields,field_description:coa_farm.field_farm_feeding__message_attachment_count
+#: model:ir.model.fields,field_description:coa_farm.field_farm_health__message_attachment_count
+#: model:ir.model.fields,field_description:coa_farm.field_farm_production__message_attachment_count
+#: model:ir.model.fields,field_description:coa_farm.field_farm_slaughter__message_attachment_count
+msgid "Attachment Count"
+msgstr "عدد المرفقات"
+
+#. module: coa_farm
+#: model:ir.model.fields,help:coa_farm.field_farm_species__gestation_days
+msgid "Average gestation period for this species."
+msgstr "متوسط فترة الحمل لهذا النوع."
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_batch__avg_weight_per_head
+msgid "Avg Weight/Head (kg)"
+msgstr "متوسط الوزن/رأس (كجم)"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_batch__name
+msgid "Batch Reference"
+msgstr "مرجع الدفعة"
+
+#. module: coa_farm
+#. odoo-python
+#: code:addons/coa_farm/models/farm_batch.py:0
+#, python-format
+msgid "Batch: %s"
+msgstr "دفعة: %s"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal__birth_date
+msgid "Birth Date"
+msgstr "تاريخ الميلاد"
+
+#. module: coa_farm
+#. odoo-python
+#: code:addons/coa_farm/models/farm_breeding.py:0
+msgid "Birth already registered for this cycle."
+msgstr "تم تسجيل الولادة لهذه الدورة بالفعل."
+
+#. module: coa_farm
+#: model:ir.model.fields.selection,name:coa_farm.selection__farm_breeding__state__born
+msgid "Born"
+msgstr "تمت الولادة"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal__breed_id
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal_profit_report__breed_id
+#: model:ir.model.fields,field_description:coa_farm.field_farm_batch__breed_id
+#: model:ir.model.fields,field_description:coa_farm.field_farm_breed__name
+msgid "Breed"
+msgstr "السلالة"
+
+#. module: coa_farm
+#: model:ir.actions.act_window,name:coa_farm.action_farm_breeding
+#: model:ir.ui.menu,name:coa_farm.menu_farm_breeding_mi
+#: model_terms:ir.ui.view,arch_db:coa_farm.view_farm_breeding_list
+msgid "Breeding"
+msgstr "التناسل"
+
+#. module: coa_farm
+#: model:ir.model,name:coa_farm.model_farm_breeding
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal__breeding_id
+#: model_terms:ir.ui.view,arch_db:coa_farm.view_farm_breeding_form
+msgid "Breeding Cycle"
+msgstr "دورة التناسل"
+
+#. module: coa_farm
+#: model:ir.actions.act_window,name:coa_farm.action_farm_breed
+#: model:ir.ui.menu,name:coa_farm.menu_farm_breed_mi
+#: model_terms:ir.ui.view,arch_db:coa_farm.view_farm_breed_list
+msgid "Breeds"
+msgstr "السلالات"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal_profit_report__capitalized_cost
+msgid "Capitalized Cost"
+msgstr "التكلفة المرسملة"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal__capitalized_cost
+msgid "Capitalized Cost (Feed+Medicine)"
+msgstr "التكلفة المرسملة (أعلاف + أدوية)"
+
+#. module: coa_farm
+#: model:farm.species,name:coa_farm.species_cattle
+msgid "Cattle"
+msgstr "أبقار"
+
+#. module: coa_farm
+#: model:ir.model.fields.selection,name:coa_farm.selection__farm_health__health_type__checkup
+msgid "Checkup"
+msgstr "فحص"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_breed__code
+#: model:ir.model.fields,field_description:coa_farm.field_farm_herd__code
+#: model:ir.model.fields,field_description:coa_farm.field_farm_species__code
+msgid "Code"
+msgstr "الرمز"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal__company_id
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal_profit_report__company_id
+#: model:ir.model.fields,field_description:coa_farm.field_farm_batch__company_id
+#: model:ir.model.fields,field_description:coa_farm.field_farm_breeding__company_id
+#: model:ir.model.fields,field_description:coa_farm.field_farm_feeding__company_id
+#: model:ir.model.fields,field_description:coa_farm.field_farm_health__company_id
+#: model:ir.model.fields,field_description:coa_farm.field_farm_herd__company_id
+#: model:ir.model.fields,field_description:coa_farm.field_farm_production__company_id
+#: model:ir.model.fields,field_description:coa_farm.field_farm_slaughter__company_id
+msgid "Company"
+msgstr "الشركة"
+
+#. module: coa_farm
+#: model:ir.ui.menu,name:coa_farm.menu_farm_config
+msgid "Configuration"
+msgstr "الإعدادات"
+
+#. module: coa_farm
+#: model_terms:ir.ui.view,arch_db:coa_farm.view_farm_health_form
+msgid "Confirm"
+msgstr "تأكيد"
+
+#. module: coa_farm
+#: model_terms:ir.ui.view,arch_db:coa_farm.view_farm_feeding_form
+msgid "Confirm & Consume"
+msgstr "تأكيد وصرف"
+
+#. module: coa_farm
+#: model_terms:ir.ui.view,arch_db:coa_farm.view_farm_production_form
+msgid "Confirm & Receive"
+msgstr "تأكيد واستلام"
+
+#. module: coa_farm
+#: model_terms:ir.ui.view,arch_db:coa_farm.view_farm_breeding_form
+msgid "Confirm Pregnancy"
+msgstr "تأكيد الحمل"
+
+#. module: coa_farm
+#: model_terms:ir.ui.view,arch_db:coa_farm.view_farm_slaughter_form
+msgid "Confirm Slaughter"
+msgstr "تأكيد الذبح"
+
+#. module: coa_farm
+#: model:ir.model.fields.selection,name:coa_farm.selection__farm_feeding__state__done
+#: model:ir.model.fields.selection,name:coa_farm.selection__farm_health__state__done
+#: model:ir.model.fields.selection,name:coa_farm.selection__farm_production__state__done
+#: model:ir.model.fields.selection,name:coa_farm.selection__farm_slaughter__state__done
+msgid "Confirmed"
+msgstr "مؤكد"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_feeding__cost
+#: model_terms:ir.ui.view,arch_db:coa_farm.view_farm_animal_form
+msgid "Cost"
+msgstr "التكلفة"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_slaughter_output__cost_share
+msgid "Cost Share"
+msgstr "حصة التكلفة"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_batch__unit_cost_per_head
+msgid "Cost/Head"
+msgstr "التكلفة/رأس"
+
+#. module: coa_farm
+#: model_terms:ir.ui.view,arch_db:coa_farm.view_farm_batch_form
+msgid "Create PO"
+msgstr "إنشاء أمر شراء"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal__create_uid
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal_weight__create_uid
+#: model:ir.model.fields,field_description:coa_farm.field_farm_batch__create_uid
+#: model:ir.model.fields,field_description:coa_farm.field_farm_breed__create_uid
+#: model:ir.model.fields,field_description:coa_farm.field_farm_breeding__create_uid
+#: model:ir.model.fields,field_description:coa_farm.field_farm_feeding__create_uid
+#: model:ir.model.fields,field_description:coa_farm.field_farm_health__create_uid
+#: model:ir.model.fields,field_description:coa_farm.field_farm_herd__create_uid
+#: model:ir.model.fields,field_description:coa_farm.field_farm_production__create_uid
+#: model:ir.model.fields,field_description:coa_farm.field_farm_slaughter__create_uid
+#: model:ir.model.fields,field_description:coa_farm.field_farm_slaughter_output__create_uid
+#: model:ir.model.fields,field_description:coa_farm.field_farm_species__create_uid
+msgid "Created by"
+msgstr "أنشئ بواسطة"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal__create_date
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal_weight__create_date
+#: model:ir.model.fields,field_description:coa_farm.field_farm_batch__create_date
+#: model:ir.model.fields,field_description:coa_farm.field_farm_breed__create_date
+#: model:ir.model.fields,field_description:coa_farm.field_farm_breeding__create_date
+#: model:ir.model.fields,field_description:coa_farm.field_farm_feeding__create_date
+#: model:ir.model.fields,field_description:coa_farm.field_farm_health__create_date
+#: model:ir.model.fields,field_description:coa_farm.field_farm_herd__create_date
+#: model:ir.model.fields,field_description:coa_farm.field_farm_production__create_date
+#: model:ir.model.fields,field_description:coa_farm.field_farm_slaughter__create_date
+#: model:ir.model.fields,field_description:coa_farm.field_farm_slaughter_output__create_date
+#: model:ir.model.fields,field_description:coa_farm.field_farm_species__create_date
+msgid "Created on"
+msgstr "أنشئ في"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal__currency_id
+#: model:ir.model.fields,field_description:coa_farm.field_farm_batch__currency_id
+#: model:ir.model.fields,field_description:coa_farm.field_farm_feeding__currency_id
+#: model:ir.model.fields,field_description:coa_farm.field_farm_health__currency_id
+#: model:ir.model.fields,field_description:coa_farm.field_farm_slaughter__currency_id
+#: model:ir.model.fields,field_description:coa_farm.field_farm_slaughter_output__currency_id
+msgid "Currency"
+msgstr "العملة"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal__current_weight
+msgid "Current Weight (kg)"
+msgstr "الوزن الحالي (كجم)"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal_weight__date
+#: model:ir.model.fields,field_description:coa_farm.field_farm_feeding__date
+#: model:ir.model.fields,field_description:coa_farm.field_farm_health__date
+#: model:ir.model.fields,field_description:coa_farm.field_farm_production__date
+#: model:ir.model.fields,field_description:coa_farm.field_farm_slaughter__date
+msgid "Date"
+msgstr "التاريخ"
+
+#. module: coa_farm
+#: model_terms:ir.ui.view,arch_db:coa_farm.view_farm_animal_form
+msgid "Dates & Location"
+msgstr "التواريخ والموقع"
+
+#. module: coa_farm
+#: model:ir.model.fields.selection,name:coa_farm.selection__farm_animal__state__dead
+#: model:ir.model.fields.selection,name:coa_farm.selection__farm_animal_profit_report__state__dead
+msgid "Dead"
+msgstr "نافق"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_batch__herd_id
+msgid "Destination Herd"
+msgstr "القطيع المستهدف"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_health__diagnosis
+msgid "Diagnosis / Notes"
+msgstr "التشخيص / ملاحظات"
+
+#. module: coa_farm
+#: model_terms:ir.ui.view,arch_db:coa_farm.view_farm_health_form
+msgid "Diagnosis / Notes..."
+msgstr "التشخيص / ملاحظات..."
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal__display_name
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal_profit_report__display_name
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal_weight__display_name
+#: model:ir.model.fields,field_description:coa_farm.field_farm_batch__display_name
+#: model:ir.model.fields,field_description:coa_farm.field_farm_breed__display_name
+#: model:ir.model.fields,field_description:coa_farm.field_farm_breeding__display_name
+#: model:ir.model.fields,field_description:coa_farm.field_farm_feeding__display_name
+#: model:ir.model.fields,field_description:coa_farm.field_farm_health__display_name
+#: model:ir.model.fields,field_description:coa_farm.field_farm_herd__display_name
+#: model:ir.model.fields,field_description:coa_farm.field_farm_production__display_name
+#: model:ir.model.fields,field_description:coa_farm.field_farm_slaughter__display_name
+#: model:ir.model.fields,field_description:coa_farm.field_farm_slaughter_output__display_name
+#: model:ir.model.fields,field_description:coa_farm.field_farm_species__display_name
+msgid "Display Name"
+msgstr "اسم العرض"
+
+#. module: coa_farm
+#: model_terms:ir.ui.view,arch_db:coa_farm.view_farm_slaughter_form
+msgid "Distribute Cost"
+msgstr "توزيع التكلفة"
+
+#. module: coa_farm
+#: model:ir.model.fields.selection,name:coa_farm.selection__farm_batch__state__draft
+#: model:ir.model.fields.selection,name:coa_farm.selection__farm_feeding__state__draft
+#: model:ir.model.fields.selection,name:coa_farm.selection__farm_health__state__draft
+#: model:ir.model.fields.selection,name:coa_farm.selection__farm_production__state__draft
+#: model:ir.model.fields.selection,name:coa_farm.selection__farm_slaughter__state__draft
+msgid "Draft"
+msgstr "مسودة"
+
+#. module: coa_farm
+#: model:ir.model.fields.selection,name:coa_farm.selection__farm_animal__activity_exception_decoration__danger
+#: model:ir.model.fields.selection,name:coa_farm.selection__farm_batch__activity_exception_decoration__danger
+msgid "Error"
+msgstr "خطأ"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_breeding__expected_birth_date
+msgid "Expected Birth Date"
+msgstr "تاريخ الولادة المتوقع"
+
+#. module: coa_farm
+#: model:ir.model.fields.selection,name:coa_farm.selection__farm_breeding__state__failed
+#: model_terms:ir.ui.view,arch_db:coa_farm.view_farm_breeding_form
+msgid "Failed"
+msgstr "فشل"
+
+#. module: coa_farm
+#: model:res.groups,name:coa_farm.group_farm_manager
+msgid "Farm / Manager"
+msgstr "المزرعة / مدير"
+
+#. module: coa_farm
+#: model:res.groups,name:coa_farm.group_farm_user
+msgid "Farm / User"
+msgstr "المزرعة / مستخدم"
+
+#. module: coa_farm
+#: model_terms:ir.ui.view,arch_db:coa_farm.res_config_settings_farm
+msgid "Farm Accounts"
+msgstr "حسابات المزرعة"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_res_company__farm_analytic_plan_id
+#: model:ir.model.fields,field_description:coa_farm.field_res_config_settings__farm_analytic_plan_id
+msgid "Farm Analytic Plan"
+msgstr "الخطة التحليلية للمزرعة"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_res_company__farm_journal_id
+#: model:ir.model.fields,field_description:coa_farm.field_res_config_settings__farm_journal_id
+msgid "Farm Journal"
+msgstr "دفتر يومية المزرعة"
+
+#. module: coa_farm
+#: model:ir.ui.menu,name:coa_farm.menu_farm_root
+#: model_terms:ir.ui.view,arch_db:coa_farm.res_config_settings_farm
+msgid "Farm Management"
+msgstr "إدارة المزارع"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal__father_id
+#: model:ir.model.fields,field_description:coa_farm.field_farm_breeding__father_id
+msgid "Father"
+msgstr "الأب"
+
+#. module: coa_farm
+#. odoo-python
+#: code:addons/coa_farm/models/farm_animal.py:0
+msgid "Father must be male."
+msgstr "يجب أن يكون الأب ذكراً."
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_feeding__feed_product_id
+msgid "Feed"
+msgstr "العلف"
+
+#. module: coa_farm
+#. odoo-python
+#: code:addons/coa_farm/models/farm_feeding.py:0
+#, python-format
+msgid "Feed cost: %s"
+msgstr "تكلفة علف: %s"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_res_company__farm_loss_location_id
+#: model:ir.model.fields,field_description:coa_farm.field_res_config_settings__farm_loss_location_id
+msgid "Feed/Medicine Loss Location"
+msgstr "موقع هالك الأعلاف/الأدوية"
+
+#. module: coa_farm
+#. odoo-python
+#: code:addons/coa_farm/models/farm_feeding.py:0
+#, python-format
+msgid "Feed: %s"
+msgstr "علف: %s"
+
+#. module: coa_farm
+#: model:ir.actions.act_window,name:coa_farm.action_farm_feeding
+#: model:ir.ui.menu,name:coa_farm.menu_farm_feeding_mi
+#: model_terms:ir.ui.view,arch_db:coa_farm.view_farm_animal_form
+#: model_terms:ir.ui.view,arch_db:coa_farm.view_farm_feeding_form
+#: model_terms:ir.ui.view,arch_db:coa_farm.view_farm_feeding_list
+msgid "Feeding"
+msgstr "التغذية"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_res_company__farm_feed_expense_account_id
+#: model:ir.model.fields,field_description:coa_farm.field_res_config_settings__farm_feed_expense_account_id
+msgid "Feeding Cost Account"
+msgstr "حساب تكلفة التغذية"
+
+#. module: coa_farm
+#: model:ir.model,name:coa_farm.model_farm_feeding
+msgid "Feeding Record"
+msgstr "سجل التغذية"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal__feeding_ids
+msgid "Feeding Records"
+msgstr "سجلات التغذية"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_feeding__feeding_type
+msgid "Feeding Type"
+msgstr "نوع التغذية"
+
+#. module: coa_farm
+#: model:ir.model.fields.selection,name:coa_farm.selection__farm_animal__gender__female
+msgid "Female"
+msgstr "أنثى"
+
+#. module: coa_farm
+#: model_terms:ir.ui.view,arch_db:coa_farm.view_farm_animal_search
+msgid "Females"
+msgstr "الإناث"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal__message_follower_ids
+#: model:ir.model.fields,field_description:coa_farm.field_farm_batch__message_follower_ids
+#: model:ir.model.fields,field_description:coa_farm.field_farm_breeding__message_follower_ids
+#: model:ir.model.fields,field_description:coa_farm.field_farm_feeding__message_follower_ids
+#: model:ir.model.fields,field_description:coa_farm.field_farm_health__message_follower_ids
+#: model:ir.model.fields,field_description:coa_farm.field_farm_production__message_follower_ids
+#: model:ir.model.fields,field_description:coa_farm.field_farm_slaughter__message_follower_ids
+msgid "Followers"
+msgstr "المتابعون"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal__message_partner_ids
+#: model:ir.model.fields,field_description:coa_farm.field_farm_batch__message_partner_ids
+#: model:ir.model.fields,field_description:coa_farm.field_farm_breeding__message_partner_ids
+#: model:ir.model.fields,field_description:coa_farm.field_farm_feeding__message_partner_ids
+#: model:ir.model.fields,field_description:coa_farm.field_farm_health__message_partner_ids
+#: model:ir.model.fields,field_description:coa_farm.field_farm_production__message_partner_ids
+#: model:ir.model.fields,field_description:coa_farm.field_farm_slaughter__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "المتابعون (الشركاء)"
+
+#. module: coa_farm
+#: model:ir.model.fields,help:coa_farm.field_farm_animal__activity_type_icon
+#: model:ir.model.fields,help:coa_farm.field_farm_batch__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr "أيقونة من Font Awesome مثال: fa-tasks"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal__gender
+msgid "Gender"
+msgstr "الجنس"
+
+#. module: coa_farm
+#: model_terms:ir.ui.view,arch_db:coa_farm.view_farm_batch_form
+msgid "Generate Animals"
+msgstr "إنشاء الحيوانات"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_species__gestation_days
+msgid "Gestation Period (days)"
+msgstr "فترة الحمل (أيام)"
+
+#. module: coa_farm
+#: model:farm.species,name:coa_farm.species_goat
+msgid "Goat"
+msgstr "ماعز"
+
+#. module: coa_farm
+#: model:ir.model.fields.selection,name:coa_farm.selection__farm_animal__state__growing
+#: model:ir.model.fields.selection,name:coa_farm.selection__farm_animal_profit_report__state__growing
+msgid "Growing"
+msgstr "في طور النمو"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal__has_message
+#: model:ir.model.fields,field_description:coa_farm.field_farm_batch__has_message
+#: model:ir.model.fields,field_description:coa_farm.field_farm_breeding__has_message
+#: model:ir.model.fields,field_description:coa_farm.field_farm_feeding__has_message
+#: model:ir.model.fields,field_description:coa_farm.field_farm_health__has_message
+#: model:ir.model.fields,field_description:coa_farm.field_farm_production__has_message
+#: model:ir.model.fields,field_description:coa_farm.field_farm_slaughter__has_message
+msgid "Has Message"
+msgstr "يحتوي على رسالة"
+
+#. module: coa_farm
+#: model:ir.actions.act_window,name:coa_farm.action_farm_health
+#: model:ir.ui.menu,name:coa_farm.menu_farm_health_mi
+#: model_terms:ir.ui.view,arch_db:coa_farm.view_farm_animal_form
+#: model_terms:ir.ui.view,arch_db:coa_farm.view_farm_health_list
+msgid "Health"
+msgstr "الصحة"
+
+#. module: coa_farm
+#: model:ir.model,name:coa_farm.model_farm_health
+msgid "Health / Medicine Record"
+msgstr "سجل صحي / علاجي"
+
+#. module: coa_farm
+#: model_terms:ir.ui.view,arch_db:coa_farm.view_farm_health_form
+msgid "Health Record"
+msgstr "سجل صحي"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal__health_ids
+msgid "Health Records"
+msgstr "السجلات الصحية"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal__herd_id
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal_profit_report__herd_id
+#: model:ir.model.fields,field_description:coa_farm.field_farm_health__herd_id
+#: model:ir.model.fields,field_description:coa_farm.field_farm_herd__name
+#: model_terms:ir.ui.view,arch_db:coa_farm.view_farm_animal_search
+#: model_terms:ir.ui.view,arch_db:coa_farm.view_farm_herd_form
+#: model_terms:ir.ui.view,arch_db:coa_farm.view_farm_profit_search
+msgid "Herd"
+msgstr "القطيع"
+
+#. module: coa_farm
+#: model:ir.model,name:coa_farm.model_farm_herd
+msgid "Herd / Group"
+msgstr "قطيع / مجموعة"
+
+#. module: coa_farm
+#: model:ir.actions.act_window,name:coa_farm.action_farm_herd
+#: model:ir.ui.menu,name:coa_farm.menu_farm_herd_mi
+#: model_terms:ir.ui.view,arch_db:coa_farm.view_farm_herd_list
+msgid "Herds"
+msgstr "القطعان"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal__id
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal_profit_report__id
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal_weight__id
+#: model:ir.model.fields,field_description:coa_farm.field_farm_batch__id
+#: model:ir.model.fields,field_description:coa_farm.field_farm_breed__id
+#: model:ir.model.fields,field_description:coa_farm.field_farm_breeding__id
+#: model:ir.model.fields,field_description:coa_farm.field_farm_feeding__id
+#: model:ir.model.fields,field_description:coa_farm.field_farm_health__id
+#: model:ir.model.fields,field_description:coa_farm.field_farm_herd__id
+#: model:ir.model.fields,field_description:coa_farm.field_farm_production__id
+#: model:ir.model.fields,field_description:coa_farm.field_farm_slaughter__id
+#: model:ir.model.fields,field_description:coa_farm.field_farm_slaughter_output__id
+#: model:ir.model.fields,field_description:coa_farm.field_farm_species__id
+msgid "ID"
+msgstr "المعرف"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal__activity_exception_icon
+#: model:ir.model.fields,field_description:coa_farm.field_farm_batch__activity_exception_icon
+msgid "Icon"
+msgstr "الأيقونة"
+
+#. module: coa_farm
+#: model:ir.model.fields,help:coa_farm.field_farm_animal__activity_exception_icon
+#: model:ir.model.fields,help:coa_farm.field_farm_batch__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "الأيقونة للإشارة إلى النشاط المستثنى."
+
+#. module: coa_farm
+#: model_terms:ir.ui.view,arch_db:coa_farm.view_farm_animal_form
+msgid "Identification"
+msgstr "بيانات التعريف"
+
+#. module: coa_farm
+#: model:ir.model.fields,help:coa_farm.field_farm_animal__message_needaction
+#: model:ir.model.fields,help:coa_farm.field_farm_batch__message_needaction
+#: model:ir.model.fields,help:coa_farm.field_farm_breeding__message_needaction
+#: model:ir.model.fields,help:coa_farm.field_farm_feeding__message_needaction
+#: model:ir.model.fields,help:coa_farm.field_farm_health__message_needaction
+#: model:ir.model.fields,help:coa_farm.field_farm_production__message_needaction
+#: model:ir.model.fields,help:coa_farm.field_farm_slaughter__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "إذا كان محدداً، فهناك رسائل جديدة تحتاج لانتباهك."
+
+#. module: coa_farm
+#: model:ir.model.fields,help:coa_farm.field_farm_animal__message_has_error
+#: model:ir.model.fields,help:coa_farm.field_farm_animal__message_has_sms_error
+#: model:ir.model.fields,help:coa_farm.field_farm_batch__message_has_error
+#: model:ir.model.fields,help:coa_farm.field_farm_batch__message_has_sms_error
+#: model:ir.model.fields,help:coa_farm.field_farm_breeding__message_has_error
+#: model:ir.model.fields,help:coa_farm.field_farm_breeding__message_has_sms_error
+#: model:ir.model.fields,help:coa_farm.field_farm_feeding__message_has_error
+#: model:ir.model.fields,help:coa_farm.field_farm_feeding__message_has_sms_error
+#: model:ir.model.fields,help:coa_farm.field_farm_health__message_has_error
+#: model:ir.model.fields,help:coa_farm.field_farm_health__message_has_sms_error
+#: model:ir.model.fields,help:coa_farm.field_farm_production__message_has_error
+#: model:ir.model.fields,help:coa_farm.field_farm_production__message_has_sms_error
+#: model:ir.model.fields,help:coa_farm.field_farm_slaughter__message_has_error
+#: model:ir.model.fields,help:coa_farm.field_farm_slaughter__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr "إذا كان محدداً، فقد حدث خطأ في تسليم بعض الرسائل."
+
+#. module: coa_farm
+#: model:ir.model.fields.selection,name:coa_farm.selection__farm_breeding__state__inseminated
+msgid "Inseminated"
+msgstr "تم التلقيح"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_breeding__insemination_date
+msgid "Insemination Date"
+msgstr "تاريخ التلقيح"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal__message_is_follower
+#: model:ir.model.fields,field_description:coa_farm.field_farm_batch__message_is_follower
+#: model:ir.model.fields,field_description:coa_farm.field_farm_breeding__message_is_follower
+#: model:ir.model.fields,field_description:coa_farm.field_farm_feeding__message_is_follower
+#: model:ir.model.fields,field_description:coa_farm.field_farm_health__message_is_follower
+#: model:ir.model.fields,field_description:coa_farm.field_farm_production__message_is_follower
+#: model:ir.model.fields,field_description:coa_farm.field_farm_slaughter__message_is_follower
+msgid "Is Follower"
+msgstr "متابع"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_product_product__is_farm_animal
+#: model:ir.model.fields,field_description:coa_farm.field_product_template__is_farm_animal
+msgid "Is a Farm Animal"
+msgstr "حيوان مزرعة"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_feeding__landed_cost_id
+#: model:ir.model.fields,field_description:coa_farm.field_farm_health__landed_cost_id
+msgid "Landed Cost"
+msgstr "التكلفة الإضافية"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_res_company__farm_landed_cost_product_id
+#: model:ir.model.fields,field_description:coa_farm.field_res_config_settings__farm_landed_cost_product_id
+msgid "Landed Cost Service Product"
+msgstr "منتج خدمة التكاليف الإضافية"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal__write_uid
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal_weight__write_uid
+#: model:ir.model.fields,field_description:coa_farm.field_farm_batch__write_uid
+#: model:ir.model.fields,field_description:coa_farm.field_farm_breed__write_uid
+#: model:ir.model.fields,field_description:coa_farm.field_farm_breeding__write_uid
+#: model:ir.model.fields,field_description:coa_farm.field_farm_feeding__write_uid
+#: model:ir.model.fields,field_description:coa_farm.field_farm_health__write_uid
+#: model:ir.model.fields,field_description:coa_farm.field_farm_herd__write_uid
+#: model:ir.model.fields,field_description:coa_farm.field_farm_production__write_uid
+#: model:ir.model.fields,field_description:coa_farm.field_farm_slaughter__write_uid
+#: model:ir.model.fields,field_description:coa_farm.field_farm_slaughter_output__write_uid
+#: model:ir.model.fields,field_description:coa_farm.field_farm_species__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal__write_date
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal_weight__write_date
+#: model:ir.model.fields,field_description:coa_farm.field_farm_batch__write_date
+#: model:ir.model.fields,field_description:coa_farm.field_farm_breed__write_date
+#: model:ir.model.fields,field_description:coa_farm.field_farm_breeding__write_date
+#: model:ir.model.fields,field_description:coa_farm.field_farm_feeding__write_date
+#: model:ir.model.fields,field_description:coa_farm.field_farm_health__write_date
+#: model:ir.model.fields,field_description:coa_farm.field_farm_herd__write_date
+#: model:ir.model.fields,field_description:coa_farm.field_farm_production__write_date
+#: model:ir.model.fields,field_description:coa_farm.field_farm_slaughter__write_date
+#: model:ir.model.fields,field_description:coa_farm.field_farm_slaughter_output__write_date
+#: model:ir.model.fields,field_description:coa_farm.field_farm_species__write_date
+msgid "Last Updated on"
+msgstr "آخر تحديث في"
+
+#. module: coa_farm
+#: model_terms:ir.ui.view,arch_db:coa_farm.view_farm_animal_form
+msgid "Lineage"
+msgstr "النسب"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal__product_id
+msgid "Linked Product"
+msgstr "المنتج المرتبط"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_res_company__farm_livestock_asset_account_id
+#: model:ir.model.fields,field_description:coa_farm.field_res_config_settings__farm_livestock_asset_account_id
+msgid "Livestock Asset Account"
+msgstr "حساب أصول الثروة الحيوانية"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_herd__location_id
+msgid "Location"
+msgstr "الموقع"
+
+#. module: coa_farm
+#: model:ir.model.fields,help:coa_farm.field_res_company__farm_loss_location_id
+#: model:ir.model.fields,help:coa_farm.field_res_config_settings__farm_loss_location_id
+msgid "Location where consumed feed/medicine is sent."
+msgstr "الموقع الذي تُرسل إليه الأعلاف/الأدوية المستهلكة."
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal__location_id
+msgid "Location/Pen"
+msgstr "الموقع/الحظيرة"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_feeding__loss_location_id
+#: model:ir.model.fields,field_description:coa_farm.field_farm_health__loss_location_id
+msgid "Loss Location"
+msgstr "موقع الهالك"
+
+#. module: coa_farm
+#: model:ir.model.fields.selection,name:coa_farm.selection__farm_animal__gender__male
+msgid "Male"
+msgstr "ذكر"
+
+#. module: coa_farm
+#: model_terms:ir.ui.view,arch_db:coa_farm.view_farm_animal_search
+msgid "Males"
+msgstr "الذكور"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_slaughter__production_id
+msgid "Manufacturing Order"
+msgstr "أمر التصنيع"
+
+#. module: coa_farm
+#: model:ir.model.fields,help:coa_farm.field_product_product__is_farm_animal
+#: model:ir.model.fields,help:coa_farm.field_product_template__is_farm_animal
+msgid "Mark this product as a farm animal for livestock tracking."
+msgstr "حدد هذا المنتج كحيوان مزرعة لتتبع الثروة الحيوانية."
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_slaughter_output__market_value
+msgid "Market Value/Unit"
+msgstr "القيمة السوقية/وحدة"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_health__medicine_cost
+msgid "Medicine Cost"
+msgstr "تكلفة الدواء"
+
+#. module: coa_farm
+#. odoo-python
+#: code:addons/coa_farm/models/farm_health.py:0
+#, python-format
+msgid "Medicine cost: %s"
+msgstr "تكلفة دواء: %s"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_health__medicine_product_id
+msgid "Medicine/Vaccine"
+msgstr "الدواء/اللقاح"
+
+#. module: coa_farm
+#. odoo-python
+#: code:addons/coa_farm/models/farm_health.py:0
+#, python-format
+msgid "Medicine: %s"
+msgstr "دواء: %s"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal__message_has_error
+#: model:ir.model.fields,field_description:coa_farm.field_farm_batch__message_has_error
+#: model:ir.model.fields,field_description:coa_farm.field_farm_breeding__message_has_error
+#: model:ir.model.fields,field_description:coa_farm.field_farm_feeding__message_has_error
+#: model:ir.model.fields,field_description:coa_farm.field_farm_health__message_has_error
+#: model:ir.model.fields,field_description:coa_farm.field_farm_production__message_has_error
+#: model:ir.model.fields,field_description:coa_farm.field_farm_slaughter__message_has_error
+msgid "Message Delivery error"
+msgstr "خطأ في تسليم الرسائل"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal__message_ids
+#: model:ir.model.fields,field_description:coa_farm.field_farm_batch__message_ids
+#: model:ir.model.fields,field_description:coa_farm.field_farm_breeding__message_ids
+#: model:ir.model.fields,field_description:coa_farm.field_farm_feeding__message_ids
+#: model:ir.model.fields,field_description:coa_farm.field_farm_health__message_ids
+#: model:ir.model.fields,field_description:coa_farm.field_farm_production__message_ids
+#: model:ir.model.fields,field_description:coa_farm.field_farm_slaughter__message_ids
+msgid "Messages"
+msgstr "الرسائل"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal__mother_id
+#: model:ir.model.fields,field_description:coa_farm.field_farm_breeding__mother_id
+msgid "Mother"
+msgstr "الأم"
+
+#. module: coa_farm
+#. odoo-python
+#: code:addons/coa_farm/models/farm_animal.py:0
+msgid "Mother must be female."
+msgstr "يجب أن تكون الأم أنثى."
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal__my_activity_date_deadline
+#: model:ir.model.fields,field_description:coa_farm.field_farm_batch__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "الموعد النهائي لنشاطي"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal__name
+msgid "Name/Number"
+msgstr "الاسم/الرقم"
+
+#. module: coa_farm
+#. odoo-python
+#: code:addons/coa_farm/models/farm_animal.py:0
+#: code:addons/coa_farm/models/farm_batch.py:0
+#: code:addons/coa_farm/models/farm_breeding.py:0
+#: code:addons/coa_farm/models/farm_feeding.py:0
+#: code:addons/coa_farm/models/farm_health.py:0
+#: code:addons/coa_farm/models/farm_production.py:0
+#: code:addons/coa_farm/models/farm_slaughter.py:0
+msgid "New"
+msgstr "جديد"
+
+#. module: coa_farm
+#: model:ir.model.fields.selection,name:coa_farm.selection__farm_animal__state__newborn
+#: model:ir.model.fields.selection,name:coa_farm.selection__farm_animal_profit_report__state__newborn
+msgid "Newborn"
+msgstr "مولود حديثاً"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal__activity_date_deadline
+#: model:ir.model.fields,field_description:coa_farm.field_farm_batch__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "الموعد النهائي للنشاط التالي"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal__activity_summary
+#: model:ir.model.fields,field_description:coa_farm.field_farm_batch__activity_summary
+msgid "Next Activity Summary"
+msgstr "ملخص النشاط التالي"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal__activity_type_id
+#: model:ir.model.fields,field_description:coa_farm.field_farm_batch__activity_type_id
+msgid "Next Activity Type"
+msgstr "نوع النشاط التالي"
+
+#. module: coa_farm
+#. odoo-python
+#: code:addons/coa_farm/models/farm_health.py:0
+msgid "No loss location configured."
+msgstr "لم يتم تحديد موقع الهالك."
+
+#. module: coa_farm
+#. odoo-python
+#: code:addons/coa_farm/models/farm_feeding.py:0
+msgid "No loss location configured. Set it in Farm settings."
+msgstr "لم يتم تحديد موقع الهالك. قم بتحديده من إعدادات المزرعة."
+
+#. module: coa_farm
+#. odoo-python
+#: code:addons/coa_farm/models/farm_production.py:0
+#: code:addons/coa_farm/models/farm_slaughter.py:0
+msgid "No production location defined."
+msgstr "لم يتم تحديد موقع الإنتاج."
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal_weight__note
+msgid "Note"
+msgstr "ملاحظة"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_breed__note
+#: model:ir.model.fields,field_description:coa_farm.field_farm_breeding__note
+msgid "Notes"
+msgstr "ملاحظات"
+
+#. module: coa_farm
+#: model_terms:ir.ui.view,arch_db:coa_farm.view_farm_breeding_form
+msgid "Notes..."
+msgstr "ملاحظات..."
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal__message_needaction_counter
+#: model:ir.model.fields,field_description:coa_farm.field_farm_batch__message_needaction_counter
+#: model:ir.model.fields,field_description:coa_farm.field_farm_breeding__message_needaction_counter
+#: model:ir.model.fields,field_description:coa_farm.field_farm_feeding__message_needaction_counter
+#: model:ir.model.fields,field_description:coa_farm.field_farm_health__message_needaction_counter
+#: model:ir.model.fields,field_description:coa_farm.field_farm_production__message_needaction_counter
+#: model:ir.model.fields,field_description:coa_farm.field_farm_slaughter__message_needaction_counter
+msgid "Number of Actions"
+msgstr "عدد الإجراءات"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_batch__head_count
+msgid "Number of Heads"
+msgstr "عدد الرؤوس"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal__message_has_error_counter
+#: model:ir.model.fields,field_description:coa_farm.field_farm_batch__message_has_error_counter
+#: model:ir.model.fields,field_description:coa_farm.field_farm_breeding__message_has_error_counter
+#: model:ir.model.fields,field_description:coa_farm.field_farm_feeding__message_has_error_counter
+#: model:ir.model.fields,field_description:coa_farm.field_farm_health__message_has_error_counter
+#: model:ir.model.fields,field_description:coa_farm.field_farm_production__message_has_error_counter
+#: model:ir.model.fields,field_description:coa_farm.field_farm_slaughter__message_has_error_counter
+msgid "Number of errors"
+msgstr "عدد الأخطاء"
+
+#. module: coa_farm
+#. odoo-python
+#: code:addons/coa_farm/models/farm_batch.py:0
+msgid "Number of heads must be greater than zero."
+msgstr "يجب أن يكون عدد الرؤوس أكبر من صفر."
+
+#. module: coa_farm
+#: model:ir.model.fields,help:coa_farm.field_farm_animal__message_needaction_counter
+#: model:ir.model.fields,help:coa_farm.field_farm_batch__message_needaction_counter
+#: model:ir.model.fields,help:coa_farm.field_farm_breeding__message_needaction_counter
+#: model:ir.model.fields,help:coa_farm.field_farm_feeding__message_needaction_counter
+#: model:ir.model.fields,help:coa_farm.field_farm_health__message_needaction_counter
+#: model:ir.model.fields,help:coa_farm.field_farm_production__message_needaction_counter
+#: model:ir.model.fields,help:coa_farm.field_farm_slaughter__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "عدد الرسائل التي تتطلب إجراءً"
+
+#. module: coa_farm
+#: model:ir.model.fields,help:coa_farm.field_farm_animal__message_has_error_counter
+#: model:ir.model.fields,help:coa_farm.field_farm_batch__message_has_error_counter
+#: model:ir.model.fields,help:coa_farm.field_farm_breeding__message_has_error_counter
+#: model:ir.model.fields,help:coa_farm.field_farm_feeding__message_has_error_counter
+#: model:ir.model.fields,help:coa_farm.field_farm_health__message_has_error_counter
+#: model:ir.model.fields,help:coa_farm.field_farm_production__message_has_error_counter
+#: model:ir.model.fields,help:coa_farm.field_farm_slaughter__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "عدد الرسائل التي حدث بها خطأ في التسليم"
+
+#. module: coa_farm
+#. odoo-python
+#: code:addons/coa_farm/models/farm_animal.py:0
+#: code:addons/coa_farm/models/farm_breeding.py:0
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal__offspring_ids
+#: model:ir.model.fields,field_description:coa_farm.field_farm_breeding__offspring_ids
+#: model_terms:ir.ui.view,arch_db:coa_farm.view_farm_animal_form
+msgid "Offspring"
+msgstr "المواليد"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal__offspring_count
+#: model:ir.model.fields,field_description:coa_farm.field_farm_breeding__offspring_count_actual
+msgid "Offspring Count"
+msgstr "عدد المواليد"
+
+#. module: coa_farm
+#: model:ir.ui.menu,name:coa_farm.menu_farm_operations
+msgid "Operations"
+msgstr "العمليات"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_slaughter__output_ids
+msgid "Output Products"
+msgstr "المنتجات الناتجة"
+
+#. module: coa_farm
+#: model:ir.model.fields,help:coa_farm.field_farm_production__product_id
+msgid "Output product (milk, eggs, wool...)."
+msgstr "المنتج الناتج (حليب، بيض، صوف...)."
+
+#. module: coa_farm
+#: model:ir.model.fields.selection,name:coa_farm.selection__farm_animal__activity_state__overdue
+#: model:ir.model.fields.selection,name:coa_farm.selection__farm_batch__activity_state__overdue
+msgid "Overdue"
+msgstr "متأخر"
+
+#. module: coa_farm
+#: model:ir.model.fields.selection,name:coa_farm.selection__farm_batch__state__po_created
+msgid "PO Created"
+msgstr "تم إنشاء أمر الشراء"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_feeding__location_id
+#: model:ir.model.fields,field_description:coa_farm.field_farm_production__location_id
+msgid "Pen"
+msgstr "الحظيرة"
+
+#. module: coa_farm
+#: model:ir.model.fields.selection,name:coa_farm.selection__farm_feeding__feeding_type__location
+msgid "Pen/Group"
+msgstr "حظيرة/مجموعة"
+
+#. module: coa_farm
+#: model:ir.model,name:coa_farm.model_farm_production
+msgid "Periodic Production (Milk/Products)"
+msgstr "إنتاج دوري (ألبان/منتجات)"
+
+#. module: coa_farm
+#: model:ir.model.fields.selection,name:coa_farm.selection__farm_animal__activity_state__planned
+#: model:ir.model.fields.selection,name:coa_farm.selection__farm_batch__activity_state__planned
+msgid "Planned"
+msgstr "مخطط"
+
+#. module: coa_farm
+#. odoo-python
+#: code:addons/coa_farm/models/farm_batch.py:0
+msgid "Please select a vendor."
+msgstr "برجاء اختيار المورد."
+
+#. module: coa_farm
+#: model:ir.model.fields.selection,name:coa_farm.selection__farm_breeding__state__confirmed
+msgid "Pregnancy Confirmed"
+msgstr "تم تأكيد الحمل"
+
+#. module: coa_farm
+#: model:ir.model.fields.selection,name:coa_farm.selection__farm_animal__state__pregnant
+#: model:ir.model.fields.selection,name:coa_farm.selection__farm_animal_profit_report__state__pregnant
+#: model_terms:ir.ui.view,arch_db:coa_farm.view_farm_animal_search
+msgid "Pregnant"
+msgstr "حامل"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_production__product_id
+#: model:ir.model.fields,field_description:coa_farm.field_farm_slaughter_output__product_id
+msgid "Product"
+msgstr "المنتج"
+
+#. module: coa_farm
+#: model:ir.actions.act_window,name:coa_farm.action_farm_production
+#: model:ir.ui.menu,name:coa_farm.menu_farm_production_mi
+#: model_terms:ir.ui.view,arch_db:coa_farm.view_farm_animal_form
+#: model_terms:ir.ui.view,arch_db:coa_farm.view_farm_production_form
+#: model_terms:ir.ui.view,arch_db:coa_farm.view_farm_production_list
+msgid "Production"
+msgstr "الإنتاج"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_res_company__farm_production_income_account_id
+#: model:ir.model.fields,field_description:coa_farm.field_res_config_settings__farm_production_income_account_id
+msgid "Production Income Account"
+msgstr "حساب إيرادات الإنتاج"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal__production_ids
+msgid "Production Records"
+msgstr "سجلات الإنتاج"
+
+#. module: coa_farm
+#. odoo-python
+#: code:addons/coa_farm/models/farm_production.py:0
+#, python-format
+msgid "Production: %s"
+msgstr "إنتاج: %s"
+
+#. module: coa_farm
+#: model:ir.model.fields.selection,name:coa_farm.selection__farm_animal__state__productive
+#: model:ir.model.fields.selection,name:coa_farm.selection__farm_animal_profit_report__state__productive
+#: model_terms:ir.ui.view,arch_db:coa_farm.view_farm_animal_search
+msgid "Productive"
+msgstr "منتج"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal_profit_report__profit
+msgid "Profit / Loss"
+msgstr "الربح / الخسارة"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal__batch_id
+#: model_terms:ir.ui.view,arch_db:coa_farm.view_farm_batch_form
+msgid "Purchase Batch"
+msgstr "دفعة الشراء"
+
+#. module: coa_farm
+#: model:ir.actions.act_window,name:coa_farm.action_farm_batch
+#: model:ir.ui.menu,name:coa_farm.menu_farm_batch_mi
+#: model_terms:ir.ui.view,arch_db:coa_farm.view_farm_batch_list
+msgid "Purchase Batches"
+msgstr "دفعات الشراء"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_batch__purchase_date
+msgid "Purchase Date"
+msgstr "تاريخ الشراء"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_batch__purchase_order_id
+msgid "Purchase Order"
+msgstr "أمر الشراء"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_batch__purchase_qty
+msgid "Purchase Quantity"
+msgstr "كمية الشراء"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_batch__purchase_uom_id
+msgid "Purchase Unit"
+msgstr "وحدة الشراء"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_feeding__quantity
+#: model:ir.model.fields,field_description:coa_farm.field_farm_health__medicine_qty
+#: model:ir.model.fields,field_description:coa_farm.field_farm_production__quantity
+#: model:ir.model.fields,field_description:coa_farm.field_farm_slaughter_output__quantity
+msgid "Quantity"
+msgstr "الكمية"
+
+#. module: coa_farm
+#: model:ir.model.fields,help:coa_farm.field_farm_batch__purchase_qty
+msgid "Quantity in purchase unit (e.g. 600 kg)."
+msgstr "الكمية بوحدة الشراء (مثال: 600 كجم)."
+
+#. module: coa_farm
+#. odoo-python
+#: code:addons/coa_farm/models/farm_feeding.py:0
+#: code:addons/coa_farm/models/farm_production.py:0
+msgid "Quantity must be greater than zero."
+msgstr "يجب أن تكون الكمية أكبر من صفر."
+
+#. module: coa_farm
+#: model:ir.model.fields.selection,name:coa_farm.selection__farm_batch__state__received
+msgid "Received"
+msgstr "تم الاستلام"
+
+#. module: coa_farm
+#. odoo-python
+#: code:addons/coa_farm/models/farm_animal.py:0
+msgid "Record Weight"
+msgstr "تسجيل الوزن"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_breeding__name
+#: model:ir.model.fields,field_description:coa_farm.field_farm_feeding__name
+#: model:ir.model.fields,field_description:coa_farm.field_farm_health__name
+#: model:ir.model.fields,field_description:coa_farm.field_farm_production__name
+#: model:ir.model.fields,field_description:coa_farm.field_farm_slaughter__name
+msgid "Reference"
+msgstr "المرجع"
+
+#. module: coa_farm
+#: model_terms:ir.ui.view,arch_db:coa_farm.view_farm_breeding_form
+msgid "Register Birth"
+msgstr "تسجيل الولادة"
+
+#. module: coa_farm
+#: model:ir.ui.menu,name:coa_farm.menu_farm_reports
+msgid "Reports"
+msgstr "التقارير"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal__activity_user_id
+#: model:ir.model.fields,field_description:coa_farm.field_farm_batch__activity_user_id
+msgid "Responsible User"
+msgstr "المستخدم المسؤول"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal__message_has_sms_error
+#: model:ir.model.fields,field_description:coa_farm.field_farm_batch__message_has_sms_error
+#: model:ir.model.fields,field_description:coa_farm.field_farm_breeding__message_has_sms_error
+#: model:ir.model.fields,field_description:coa_farm.field_farm_feeding__message_has_sms_error
+#: model:ir.model.fields,field_description:coa_farm.field_farm_health__message_has_sms_error
+#: model:ir.model.fields,field_description:coa_farm.field_farm_production__message_has_sms_error
+#: model:ir.model.fields,field_description:coa_farm.field_farm_slaughter__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "خطأ في تسليم الرسائل النصية"
+
+#. module: coa_farm
+#: model_terms:ir.ui.view,arch_db:coa_farm.view_farm_animal_search
+#: model_terms:ir.ui.view,arch_db:coa_farm.view_farm_profit_search
+msgid "Search"
+msgstr "بحث"
+
+#. module: coa_farm
+#. odoo-python
+#: code:addons/coa_farm/models/farm_health.py:0
+msgid "Select a source location for the medicine."
+msgstr "اختر الموقع المصدر للدواء."
+
+#. module: coa_farm
+#: model:ir.model.fields,help:coa_farm.field_res_company__farm_landed_cost_product_id
+#: model:ir.model.fields,help:coa_farm.field_res_config_settings__farm_landed_cost_product_id
+msgid ""
+"Service product used for capitalizing feed/medicine costs onto animal stock "
+"value via Landed Cost."
+msgstr ""
+"منتج خدمي يُستخدم لرسملة تكاليف الأعلاف/الأدوية على قيمة مخزون الحيوانات "
+"عبر التكاليف الإضافية."
+
+#. module: coa_farm
+#. odoo-python
+#: code:addons/coa_farm/models/farm_slaughter.py:0
+msgid "Set market values on output products first."
+msgstr "حدد القيم السوقية للمنتجات الناتجة أولاً."
+
+#. module: coa_farm
+#: model:farm.species,name:coa_farm.species_sheep
+msgid "Sheep"
+msgstr "أغنام"
+
+#. module: coa_farm
+#: model:ir.actions.act_window,name:coa_farm.action_farm_slaughter
+#: model:ir.model.fields,field_description:coa_farm.field_farm_slaughter_output__slaughter_id
+#: model:ir.ui.menu,name:coa_farm.menu_farm_slaughter_mi
+#: model_terms:ir.ui.view,arch_db:coa_farm.view_farm_slaughter_form
+#: model_terms:ir.ui.view,arch_db:coa_farm.view_farm_slaughter_list
+msgid "Slaughter"
+msgstr "الذبح"
+
+#. module: coa_farm
+#: model:ir.model,name:coa_farm.model_farm_slaughter
+msgid "Slaughter Operation"
+msgstr "عملية ذبح"
+
+#. module: coa_farm
+#: model:ir.model,name:coa_farm.model_farm_slaughter_output
+msgid "Slaughter Output Product"
+msgstr "منتج ناتج عن الذبح"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal_profit_report__slaughter_value
+msgid "Slaughter Value"
+msgstr "قيمة الذبح"
+
+#. module: coa_farm
+#. odoo-python
+#: code:addons/coa_farm/models/farm_slaughter.py:0
+#, python-format
+msgid "Slaughter: %(ref)s - %(prod)s"
+msgstr "ذبح: %(ref)s - %(prod)s"
+
+#. module: coa_farm
+#: model:ir.model.fields.selection,name:coa_farm.selection__farm_animal__state__slaughtered
+#: model:ir.model.fields.selection,name:coa_farm.selection__farm_animal_profit_report__state__slaughtered
+msgid "Slaughtered"
+msgstr "مذبوح"
+
+#. module: coa_farm
+#: model:ir.model.fields.selection,name:coa_farm.selection__farm_animal__state__sold
+#: model:ir.model.fields.selection,name:coa_farm.selection__farm_animal_profit_report__state__sold
+msgid "Sold"
+msgstr "مباع"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_feeding__source_location_id
+#: model:ir.model.fields,field_description:coa_farm.field_farm_health__source_location_id
+msgid "Source Location"
+msgstr "الموقع المصدر"
+
+#. module: coa_farm
+#: model:ir.actions.act_window,name:coa_farm.action_farm_species
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal__species_id
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal_profit_report__species_id
+#: model:ir.model.fields,field_description:coa_farm.field_farm_batch__species_id
+#: model:ir.model.fields,field_description:coa_farm.field_farm_breed__species_id
+#: model:ir.model.fields,field_description:coa_farm.field_farm_breeding__species_id
+#: model:ir.model.fields,field_description:coa_farm.field_farm_species__name
+#: model:ir.ui.menu,name:coa_farm.menu_farm_species_mi
+#: model_terms:ir.ui.view,arch_db:coa_farm.view_farm_animal_search
+#: model_terms:ir.ui.view,arch_db:coa_farm.view_farm_profit_search
+#: model_terms:ir.ui.view,arch_db:coa_farm.view_farm_species_list
+msgid "Species"
+msgstr "النوع"
+
+#. module: coa_farm
+#: model:ir.model.fields.selection,name:coa_farm.selection__farm_feeding__feeding_type__animal
+msgid "Specific Animal"
+msgstr "حيوان محدد"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal__state
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal_profit_report__state
+#: model:ir.model.fields,field_description:coa_farm.field_farm_batch__state
+#: model:ir.model.fields,field_description:coa_farm.field_farm_breeding__state
+#: model:ir.model.fields,field_description:coa_farm.field_farm_feeding__state
+#: model:ir.model.fields,field_description:coa_farm.field_farm_health__state
+#: model:ir.model.fields,field_description:coa_farm.field_farm_production__state
+#: model:ir.model.fields,field_description:coa_farm.field_farm_slaughter__state
+#: model_terms:ir.ui.view,arch_db:coa_farm.view_farm_animal_search
+#: model_terms:ir.ui.view,arch_db:coa_farm.view_farm_profit_search
+msgid "Status"
+msgstr "الحالة"
+
+#. module: coa_farm
+#: model:ir.model.fields,help:coa_farm.field_farm_animal__activity_state
+#: model:ir.model.fields,help:coa_farm.field_farm_batch__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"الحالة بناءً على الأنشطة\n"
+"متأخر: تاريخ الاستحقاق قد مر\n"
+"اليوم: تاريخ النشاط هو اليوم\n"
+"مخطط: الأنشطة المستقبلية."
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_feeding__stock_move_id
+#: model:ir.model.fields,field_description:coa_farm.field_farm_health__stock_move_id
+#: model:ir.model.fields,field_description:coa_farm.field_farm_production__stock_move_id
+#: model:ir.model.fields,field_description:coa_farm.field_farm_slaughter_output__stock_move_id
+msgid "Stock Move"
+msgstr "حركة المخزون"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_production__dest_location_id
+#: model:ir.model.fields,field_description:coa_farm.field_farm_slaughter__dest_location_id
+msgid "Storage Location"
+msgstr "موقع التخزين"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal__tag_number
+msgid "Tag Number"
+msgstr "رقم الترقيم"
+
+#. module: coa_farm
+#: model:ir.model.constraint,message:coa_farm.constraint_farm_animal_tag_number_uniq
+msgid "Tag number must be unique per company."
+msgstr "يجب أن يكون رقم الترقيم فريداً لكل شركة."
+
+#. module: coa_farm
+#. odoo-python
+#: code:addons/coa_farm/models/farm_batch.py:0
+msgid "The selected product is not a farm animal."
+msgstr "المنتج المحدد ليس حيوان مزرعة."
+
+#. module: coa_farm
+#: model:ir.model.fields.selection,name:coa_farm.selection__farm_animal__activity_state__today
+#: model:ir.model.fields.selection,name:coa_farm.selection__farm_batch__activity_state__today
+msgid "Today"
+msgstr "اليوم"
+
+#. module: coa_farm
+#: model_terms:ir.ui.view,arch_db:coa_farm.view_farm_profit_list
+msgid "Total"
+msgstr "الإجمالي"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal__total_cost
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal_profit_report__total_cost
+#: model:ir.model.fields,field_description:coa_farm.field_farm_batch__total_cost
+msgid "Total Cost"
+msgstr "إجمالي التكلفة"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_slaughter__total_output_value
+msgid "Total Output Value"
+msgstr "إجمالي قيمة الناتج"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_batch__total_weight_kg
+msgid "Total Weight (kg)"
+msgstr "إجمالي الوزن (كجم)"
+
+#. module: coa_farm
+#: model:ir.model.fields.selection,name:coa_farm.selection__farm_health__health_type__treatment
+msgid "Treatment"
+msgstr "علاج"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_health__health_type
+msgid "Type"
+msgstr "النوع"
+
+#. module: coa_farm
+#: model:ir.model.fields,help:coa_farm.field_farm_animal__activity_exception_decoration
+#: model:ir.model.fields,help:coa_farm.field_farm_batch__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "نوع النشاط المستثنى في السجل."
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_feeding__uom_id
+#: model:ir.model.fields,field_description:coa_farm.field_farm_production__uom_id
+#: model:ir.model.fields,field_description:coa_farm.field_farm_slaughter_output__uom_id
+msgid "Unit"
+msgstr "الوحدة"
+
+#. module: coa_farm
+#: model:ir.model.fields.selection,name:coa_farm.selection__farm_health__health_type__vaccination
+msgid "Vaccination"
+msgstr "تحصين"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_slaughter_output__value
+msgid "Value"
+msgstr "القيمة"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_batch__partner_id
+msgid "Vendor"
+msgstr "المورد"
+
+#. module: coa_farm
+#: model:ir.model.fields,help:coa_farm.field_farm_feeding__source_location_id
+msgid "Warehouse location to consume feed from."
+msgstr "موقع المستودع الذي سيتم صرف العلف منه."
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal__website_message_ids
+#: model:ir.model.fields,field_description:coa_farm.field_farm_batch__website_message_ids
+#: model:ir.model.fields,field_description:coa_farm.field_farm_breeding__website_message_ids
+#: model:ir.model.fields,field_description:coa_farm.field_farm_feeding__website_message_ids
+#: model:ir.model.fields,field_description:coa_farm.field_farm_health__website_message_ids
+#: model:ir.model.fields,field_description:coa_farm.field_farm_production__website_message_ids
+#: model:ir.model.fields,field_description:coa_farm.field_farm_slaughter__website_message_ids
+msgid "Website Messages"
+msgstr "رسائل الموقع"
+
+#. module: coa_farm
+#: model:ir.model.fields,help:coa_farm.field_farm_animal__website_message_ids
+#: model:ir.model.fields,help:coa_farm.field_farm_batch__website_message_ids
+#: model:ir.model.fields,help:coa_farm.field_farm_breeding__website_message_ids
+#: model:ir.model.fields,help:coa_farm.field_farm_feeding__website_message_ids
+#: model:ir.model.fields,help:coa_farm.field_farm_health__website_message_ids
+#: model:ir.model.fields,help:coa_farm.field_farm_production__website_message_ids
+#: model:ir.model.fields,help:coa_farm.field_farm_slaughter__website_message_ids
+msgid "Website communication history"
+msgstr "سجل تواصل الموقع"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal_weight__weight
+msgid "Weight (kg)"
+msgstr "الوزن (كجم)"
+
+#. module: coa_farm
+#: model:ir.model.fields,field_description:coa_farm.field_farm_animal__weight_ids
+msgid "Weight Log"
+msgstr "سجل الأوزان"
+
+#. module: coa_farm
+#: model_terms:ir.ui.view,arch_db:coa_farm.view_farm_animal_form
+msgid "Weights"
+msgstr "الأوزان"
+
+#. module: coa_farm
+#: model:ir.model.fields,help:coa_farm.field_farm_feeding__loss_location_id
+msgid "Where consumed feed goes. Defaults to settings."
+msgstr "الموقع الذي يُرسل إليه العلف المستهلك. القيمة الافتراضية من الإعدادات."
+
+#. module: coa_farm
+#: model_terms:ir.ui.view,arch_db:coa_farm.view_farm_animal_form
+msgid "kg"
+msgstr "كجم"

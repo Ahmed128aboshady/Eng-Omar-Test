@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_farm_animal_sale_wizard" model="ir.ui.view">
+        <field name="name">farm.animal.sale.wizard.form</field>
+        <field name="model">farm.animal.sale.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Sell Live Animals">
+                <group>
+                    <group>
+                        <field name="partner_id"/>
+                        <field name="date_order"/>
+                    </group>
+                    <group>
+                        <field name="margin_percent"/>
+                        <field name="down_payment_amount"/>
+                        <field name="currency_id" invisible="1"/>
+                    </group>
+                </group>
+                <group>
+                    <field name="animal_ids" widget="many2many_tags"/>
+                </group>
+                <field name="line_ids">
+                    <list editable="bottom">
+                        <field name="animal_id"/>
+                        <field name="tag_number"/>
+                        <field name="species_id"/>
+                        <field name="current_weight"/>
+                        <field name="total_cost" sum="Total Cost"/>
+                        <field name="sale_price" sum="Total Sale"/>
+                        <field name="margin_pct" widget="float"/>
+                        <field name="currency_id" column_invisible="1"/>
+                    </list>
+                </field>
+                <group class="oe_subtotal_footer oe_right">
+                    <field name="total_cost"/>
+                    <field name="total_sale_price"/>
+                    <field name="total_profit" class="oe_subtotal_footer_separator"/>
+                </group>
+                <footer>
+                    <button name="action_create_sale_order" type="object" string="Create Sale Order" class="btn-primary"/>
+                    <button string="Cancel" class="btn-secondary" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_farm_sell_animals" model="ir.actions.act_window">
+        <field name="name">Sell Live Animals</field>
+        <field name="res_model">farm.animal.sale.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+
+    <record id="view_sale_order_farm_inherit" model="ir.ui.view">
+        <field name="name">sale.order.farm.inherit</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sale.view_order_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//notebook" position="inside">
+                <page string="Livestock Animals" name="farm_animals" invisible="not farm_animal_ids">
+                    <group>
+                        <field name="farm_down_payment_note" readonly="1" invisible="not farm_down_payment_note"/>
+                    </group>
+                    <field name="farm_animal_ids" readonly="1">
+                        <list>
+                            <field name="name"/><field name="tag_number"/><field name="species_id"/>
+                            <field name="total_cost"/><field name="sale_price"/><field name="profit"/><field name="state"/>
+                        </list>
+                    </field>
+                </page>
+            </xpath>
+        </field>
+    </record>
+</odoo>
