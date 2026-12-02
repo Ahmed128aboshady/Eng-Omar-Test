@@ -45,7 +45,7 @@ class FarmHerd(models.Model):
         account = self.env['account.analytic.account'].create({
             'name': self.name,
             'plan_id': plan.id,
-            'company_id': self.company_id.id,
+            'company_id': (self.company_id or self.env.company).id,
         })
         self.analytic_account_id = account.id
         return account
