@@ -6,7 +6,7 @@ from odoo.exceptions import UserError
 class CoaCheck(models.Model):
     _name = 'coa.check'
     _description = 'Bank Check'
-    _inherit = ['mail.thread', 'mail.activity.mixin']
+    _inherit = ['mail.thread', 'mail.activity.mixin', 'analytic.mixin']
     _order = 'due_date asc, id desc'
 
     name = fields.Char(
@@ -38,9 +38,6 @@ class CoaCheck(models.Model):
         default=fields.Date.context_today, tracking=True)
     amount = fields.Monetary(
         string='Amount', required=True, currency_field='currency_id', tracking=True)
-    analytic_distribution = fields.Json(string='Analytic Distribution')
-    analytic_precision = fields.Integer(
-        default=lambda self: self.env['decimal.precision'].precision_get('Percentage Analytic'))
     memo = fields.Char(string='Memo / Description')
     state = fields.Selection(
         [('draft', 'Draft'),
